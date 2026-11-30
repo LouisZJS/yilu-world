@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """静态站生成器（零第三方依赖）。
 
     python build.py            # 输出到 dist/
@@ -125,6 +125,29 @@ def post_url(p: dict) -> str:
     return f"post/{p['id']}.html"
 
 
+def load_headlines() -> dict:
+    """站点标题与小红书标题分开：站点用简洁、点明要点的 headline。"""
+    f = ROOT / "data" / "headlines.json"
+    if not f.exists():
+        return {}
+    try:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        return {k: v for k, v in data.items() if not k.startswith("_")}
+    except Exception as exc:
+        print(f"  ! headlines.json 读取失败: {exc}")
+        return {}
+
+
+HEADLINES = load_headlines()
+
+
+def headline(p: dict) -> str:
+    t = HEADLINES.get(p["id"]) or p.get("headline") or p["title"]
+    # 数字+单位粘成一个整体，避免主标题断成「25 / 万美元」（靠标题字号配平）
+    t = re.sub(r"(?<=\d)(?=[万亿])", "\u2060", t)
+    return re.sub(r"(?<=[万亿])(?=美元|元)", "\u2060", t)
+
+
 def col_url(c: str) -> str:
     return f"column/{COLUMNS[c]['slug']}.html"
 
@@ -185,10 +208,19 @@ def nav(root: str, active: str = "") -> str:
 </div></nav>'''
 
 
-def header(root: str, active: str, issue: int, today: str) -> str:
+def header(root: str, active: str, issue: int, today: str, page_date: str | None = None) -> str:
+    pd = page_date or today
     return f'''<header class="masthead wrap">
-  <div class="mast-top"><span>VOL. {issue:03d} <span class="dot">·</span> 每日更新</span>
-  <span>{today.replace("-", " / ")} <span class="dot">·</span> {weekday(today)}</span></div>
+  <div class="mast-top">
+    <span>第 {issue:03d} 期 <span class="dot">·</span> 每日新闻纸</span>
+    <div class="cal-wrap">
+      <button class="cal-btn" data-cal data-date="{pd}" aria-expanded="false" aria-controls="cal-pop">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M2.5 4.5h11v9h-11zM2.5 7.5h11M5.5 2.5v4M10.5 2.5v4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        <span>{pd.replace("-", ".")}</span><span class="cal-wd">{weekday(pd)}</span>
+      </button>
+      <div class="cal-pop" id="cal-pop" hidden></div>
+    </div>
+  </div>
   <div class="mast-name"><a href="{root}index.html">{SITE["name"]}</a></div>
   <div class="mast-sub">{SITE["tagline"]}</div>
   <div class="rule-double"></div>
@@ -219,7 +251,8 @@ def footer(root: str) -> str:
 </div></footer>'''
 
 
-def shell(root: str, title: str, body: str, active: str, issue: int, today: str, desc: str = "", og_img: str = "") -> str:
+def shell(root: str, title: str, body: str, active: str, issue: int, today: str, desc: str = "",
+          og_img: str = "", page_date: str | None = None) -> str:
     desc = desc or SITE["desc"]
     og = f'<meta property="og:image" content="{e(og_img)}">' if og_img else ""
     return f'''<!doctype html><html lang="zh-CN"><head>
@@ -234,7 +267,7 @@ def shell(root: str, title: str, body: str, active: str, issue: int, today: str,
 <link rel="stylesheet" href="{root}style.css">
 <script>window.__ROOT__="{root}";</script>
 </head><body>
-{header(root, active, issue, today)}
+{header(root, active, issue, today, page_date)}
 <div class="page-main">
 {body}
 </div>
@@ -260,7 +293,7 @@ def card(root: str, p: dict, with_img: bool = True) -> str:
   {img}
   <div class="card-body">
     <div class="card-kicker">{c["name"]} · No.{p["issue"]:03d}</div>
-    <h3>{e(p["title"])}</h3>
+    <h3>{e(headline(p))}</h3>
     <p>{e(p["lead"])}</p>
     <div class="meta">{fmt_md(p["date"])} · {read_time(p)} 分钟</div>
   </div>
@@ -279,14 +312,14 @@ def brief_row(root: str, b: dict, show_sum: bool = False) -> str:
 def lead_block(root: str, p: dict) -> str:
     c = COLUMNS[p["column"]]
     cov = cover_of(p)
-    media = f'<a class="lead-media" href="{root}{post_url(p)}"><img src="{root}{cov["file"]}" alt="{e(p["title"])}"></a>' if cov else ""
+    media = f'<a class="lead-media" href="{root}{post_url(p)}"><img src="{root}{cov["file"]}" alt="{e(headline(p))}"></a>' if cov else ""
     tk = takeaway_text(p)
     tk_html = f'<p class="lead-take"><span>关你什么事</span>{e(tk)}</p>' if tk else ""
     return f'''<section class="lead">
   {media}
   <div class="lead-body">
     <div class="kicker">{c["name"]}<span class="no">No.{p["issue"]:03d} · {fmt_md(p["date"])}</span></div>
-    <h1><a href="{root}{post_url(p)}">{e(p["title"])}</a></h1>
+    <h1><a href="{root}{post_url(p)}">{e(headline(p))}</a></h1>
     <p class="dek">{e(p["lead"])}</p>
     {tk_html}
     <div class="meta">{read_time(p)} 分钟阅读 · {len(p.get("sources", []))} 个信源</div>
@@ -373,9 +406,14 @@ def build_post(p: dict, posts: list[dict], issue: int, today: str) -> str:
     q_block = f'<div class="question"><span class="lab">留个话口</span>{e(q)}</div>' if q else ""
 
     srcs = p.get("sources", [])
-    src_html = "、".join(
-        f'{e(s["name"])}（{e(s["date"])}）' if s.get("date") else e(s["name"]) for s in srcs
-    ) or "见正文"
+
+    def _src(s):
+        label = f'{e(s["name"])}（{e(s["date"])}）' if s.get("date") else e(s["name"])
+        if s.get("url"):
+            return f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{label}</a>'
+        return label
+
+    src_html = "、".join(_src(s) for s in srcs) or "见正文"
     tags = " ".join(f'<a href="{root}{topic_url(t)}">{TOPICS[t][0]}</a>' for t in p.get("topics", []) if t in TOPICS)
 
     same = [x for x in posts if x["column"] == p["column"] and x["id"] != p["id"]]
@@ -385,19 +423,19 @@ def build_post(p: dict, posts: list[dict], issue: int, today: str) -> str:
     next_p = newer[0] if newer else None
     nav_links = ""
     if prev_p:
-        nav_links += f'<a href="{root}{post_url(prev_p)}"><span class="dir">上一篇</span>{e(prev_p["title"])}</a>'
+        nav_links += f'<a href="{root}{post_url(prev_p)}"><span class="dir">上一篇</span>{e(headline(prev_p))}</a>'
     else:
         nav_links += "<span></span>"
     if next_p:
-        nav_links += f'<a href="{root}{post_url(next_p)}" style="text-align:right"><span class="dir">下一篇</span>{e(next_p["title"])}</a>'
+        nav_links += f'<a href="{root}{post_url(next_p)}" style="text-align:right"><span class="dir">下一篇</span>{e(headline(next_p))}</a>'
 
-    hero = f'<figure class="hero"><img src="{root}{cov["file"]}" alt="{e(p["title"])}"><figcaption>封面 · {cov.get("credit", "自制")}</figcaption></figure>' if cov else ""
+    hero = f'<figure class="hero"><img src="{root}{cov["file"]}" alt="{e(headline(p))}"><figcaption>封面 · {cov.get("credit", "自制")}</figcaption></figure>' if cov else ""
 
     body = f'''<div class="wrap">
 <article class="post">
   <header class="post-head">
     <div class="kicker"><a href="{root}{col_url(p["column"])}">{c["name"]}</a><span class="no">No.{p["issue"]:03d}</span></div>
-    <h1>{e(p["title"])}</h1>
+    <h1>{e(headline(p))}</h1>
     <p class="dek">{e(p["lead"])}</p>
     <div class="byline"><span>{fmt_date(p["date"])} {hhmm(p["published_at"])}</span>
       <span>{read_time(p)} 分钟阅读</span><span class="tagline">{tags}</span></div>
@@ -413,7 +451,7 @@ def build_post(p: dict, posts: list[dict], issue: int, today: str) -> str:
 </div>'''
     desc = p["lead"][:80]
     og_img = f'{SITE["base"].rstrip("/")}/{cov["file"]}' if cov else ""
-    return shell(root, f'{p["title"]} · {SITE["name"]}', body, p["column"], issue, today, desc, og_img)
+    return shell(root, f'{headline(p)} · {SITE["name"]}', body, p["column"], issue, today, desc, og_img, page_date=p["date"])
 
 
 def build_column(c: str, posts: list[dict], issue: int, today: str) -> str:
@@ -466,7 +504,7 @@ def build_day(d: str, posts: list[dict], briefs: list[dict], issue: int, today: 
 {sec_head("快讯")}<ul class="briefs wide">{briefs_html}</ul>
 <p style="margin-top:24px"><a class="more" href="{root}archive/index.html">← 全部归档</a></p>
 </div>'''
-    return shell(root, f'{fmt_date(d)} · {SITE["name"]}', body, "", issue, today)
+    return shell(root, f'{fmt_date(d)} · {SITE["name"]}', body, "", issue, today, page_date=d)
 
 
 def build_archive(posts: list[dict], issue: int, today: str) -> str:
@@ -531,7 +569,7 @@ def build_feed(posts: list[dict], today: str) -> str:
     items = ""
     for p in posts[:40]:
         link = f'{SITE["base"].rstrip("/")}/{post_url(p)}'
-        items += f'''<item><title>{e(p["title"])}</title><link>{e(link)}</link>
+        items += f'''<item><title>{e(headline(p))}</title><link>{e(link)}</link>
 <guid isPermaLink="true">{e(link)}</guid><pubDate>{rfc822(p["published_at"])}</pubDate>
 <description>{e(p["lead"])}</description></item>'''
     return f'''<?xml version="1.0" encoding="UTF-8"?>
@@ -544,12 +582,19 @@ def build_feed(posts: list[dict], today: str) -> str:
 def build_search_index(posts: list[dict], briefs: list[dict]) -> str:
     rows = []
     for p in posts:
-        rows.append({"t": p["title"], "u": post_url(p), "c": f'{COLUMNS[p["column"]]["name"]} · No.{p["issue"]:03d}',
+        rows.append({"t": headline(p).replace("\u2060", ""), "u": post_url(p), "c": f'{COLUMNS[p["column"]]["name"]} · No.{p["issue"]:03d}',
                      "d": p["date"], "g": " ".join(clean_tag(t) for t in p.get("tags", [])) + " " + " ".join(TOPICS[t][0] for t in p.get("topics", []) if t in TOPICS)})
     for b in briefs:
         rows.append({"t": clean(b["title"]), "u": b["url"], "c": clean(b["source"]), "d": b["date"],
                      "g": " ".join(TOPICS[t][0] for t in b.get("topics", []) if t in TOPICS)})
     return json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+
+
+def build_calendar(posts: list[dict]) -> str:
+    dates: dict[str, int] = {}
+    for p in posts:
+        dates[p["date"]] = dates.get(p["date"], 0) + 1
+    return json.dumps({"dates": dates, "latest": posts[0]["date"]}, ensure_ascii=False, separators=(",", ":"))
 
 
 def build_sitemap(posts: list[dict], today: str) -> str:
@@ -591,6 +636,7 @@ def main() -> None:
     write("about.html", build_about(issue, today))
     write("feed.xml", build_feed(posts, today))
     write("search.json", build_search_index(posts, briefs))
+    write("calendar.json", build_calendar(posts))
     write("sitemap.xml", build_sitemap(posts, today))
     write("robots.txt", f'User-agent: *\nAllow: /\nSitemap: {SITE["base"]}/sitemap.xml\n')
 

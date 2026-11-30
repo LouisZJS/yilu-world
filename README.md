@@ -5,7 +5,8 @@
 
 - 线上地址：本地跑通，托管待定（见文末）
 - 技术栈：Python 3.10+ 标准库，零依赖；纯静态 HTML/CSS/JS
-- 数据：`data/posts/*.json`（深读）+ `data/briefs/*.json`（快讯）
+- 版式：旧报纸（米黄新闻纸、宋体标题、朱红、网点图）；右上角日历可翻旧报
+- 数据：`data/posts/*.json`（深读）+ `data/briefs/*.json`（快讯）+ `data/headlines.json`（网站标题）
 
 ## 目录
 
@@ -18,10 +19,11 @@
 ├─ update.py          每日一条龙：sync → fetch → build [--commit]
 ├─ data/
 │  ├─ posts/<date>/<slug>.json     一篇深读一个文件
-│  └─ briefs/<date>.json           当天快讯数组
+│  ├─ briefs/<date>.json           当天快讯数组
+│  └─ headlines.json               网站标题（按 id；与小红书标题分开）
 ├─ assets/img/<date>/              封面 / 信息图 / 对比图
 ├─ static/                         style.css · app.js · favicon.svg
-└─ dist/                           构建产物（不进 git）
+├─ dist/                           构建产物（不进 git，含 calendar.json）
 ```
 
 ## 每天怎么更新
@@ -42,11 +44,30 @@ python serve.py           # http://127.0.0.1:8765 预览
 
 > 用 `D:\Learning\.venv\Scripts\python.exe` 也行，脚本零依赖，任何 3.10+ 的 Python 都能跑。
 
+## 标题：网站不跟小红书标题走
+
+小红书的标题要钩子、要情绪；这个站**不要标题党**——标题一句话说清「这条新闻里对我最有用的信息」。
+
+两种写法，任选：
+
+1. `data/headlines.json`（推荐，集中管理）：
+
+```json
+{
+  "2026-11-30-2030-ck": "美国一银行被接管，25万美元内存款全额保障"
+}
+```
+
+2. 直接写进稿件 JSON：`"headline": "两融新规：存量不强制了结，新开仓收紧"`。
+
+优先级：稿件 `headline` → `headlines.json` → 小红书原 `title`（会偏钩子，只作兜底）。
+`update.py` 每天会列出没有网站标题的稿子，提醒补齐。
+
 ## 站点长什么样
 
 | 路径 | 内容 |
 | --- | --- |
-| `/` | 头条 + 今日其余 + 快讯 + 领域/日期侧栏 |
+| `/` | 头条 + 今日其余 + 快讯 + 领域/日期侧栏；右上角日期点开是日历 |
 | `/post/<id>.html` | 文章页：正文、关你什么事、留个话口、信息图、来源、上下篇 |
 | `/column/<slug>.html` | 四个栏目：财知道 / 前沿 / 此刻 / 冷观察 |
 | `/topic/<topic>.html` | 领域页：AI、芯片、航天、医疗器械、生物医药…… |
@@ -54,6 +75,7 @@ python serve.py           # http://127.0.0.1:8765 预览
 | `/archive/index.html` | 按月归档 |
 | `/briefs.html` | 全部快讯（按日分组，双栏） |
 | `/feed.xml` | RSS 订阅 |
+| `/calendar.json` | 有稿日期 → 条数；右上角日历读它 |
 | `/search.json` | 搜索索引（Ctrl+K 或 `/` 唤起） |
 
 ## 一篇深读的 JSON 长这样
@@ -61,6 +83,7 @@ python serve.py           # http://127.0.0.1:8765 预览
 ```json
 {
   "id": "2026-11-30-2030-ck",
+  "headline": "美国一银行被接管，25万美元内存款全额保障",
   "date": "2026-11-30",
   "published_at": "2026-11-30T20:52",
   "column": "CK",
@@ -119,6 +142,8 @@ python build.py
 python tools/test_site.py     # 站内链接 404 + 搜索（需 Playwright + 本机 Edge）
 python tools/audit.py         # 390 / 768 / 1280 三档横向溢出（同上）
 ```
+
+手动过一眼：右上角日期 → 日历弹层能翻月、有稿日期带红点、点一天能跳到当天、Esc/点外面能关。
 
 > 构建本身零依赖；两个自检脚本要 `pip install playwright` 并 `playwright install msedge`，不想装可以只跑 `build.py`。
 

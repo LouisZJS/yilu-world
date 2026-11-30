@@ -73,3 +73,96 @@
   var btns = document.querySelectorAll("[data-search]");
   for (var i = 0; i < btns.length; i++) btns[i].addEventListener("click", open);
 })();
+
+/* 日历：点右上角日期，按天翻旧报 */
+(function () {
+  var btn = document.querySelector("[data-cal]");
+  var pop = document.getElementById("cal-pop");
+  if (!btn || !pop) return;
+
+  var root = window.__ROOT__ || "";
+  var pageDate = btn.getAttribute("data-date") || "";
+  var data = null, loading = false;
+  var view = pageDate ? new Date(pageDate + "T00:00:00") : new Date();
+  var CACHE = null;
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function urlOf(s) {
+    var p = s.split("-");
+    return root + p[0] + "/" + p[1] + "/" + p[2] + "/index.html";
+  }
+
+  function open() {
+    pop.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    if (!data && !loading) load();
+    else render();
+  }
+  function close() {
+    pop.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+  }
+  function toggle() {
+    if (pop.hidden) open(); else close();
+  }
+
+  function load() {
+    loading = true;
+    pop.innerHTML = '<div class="cal-empty">正在取旧报…</div>';
+    fetch(root + "calendar.json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) { data = d; loading = false; render(); })
+      .catch(function () {
+        loading = false;
+        pop.innerHTML = '<div class="cal-empty">日历加载失败</div>';
+      });
+  }
+
+  function render() {
+    if (!data) return;
+    var dates = data.dates || {};
+    var y = view.getFullYear(), m = view.getMonth();
+    var first = new Date(y, m, 1);
+    var offset = (first.getDay() + 6) % 7;          // 周一开头
+    var days = new Date(y, m + 1, 0).getDate();
+    var today = ymd(new Date());
+
+    var head = '<div class="cal-head"><b>' + y + " 年 " + (m + 1) + " 月</b>" +
+      '<span class="cal-nav"><button data-m="-1" aria-label="上一月">‹</button>' +
+      '<button data-m="1" aria-label="下一月">›</button></span></div>';
+    var wk = '<div class="cal-wd-row">' +
+      ["一", "二", "三", "四", "五", "六", "日"].map(function (w) { return "<div>" + w + "</div>"; }).join("") + "</div>";
+
+    var cells = "";
+    for (var i = 0; i < offset; i++) cells += '<span class="cal-d"></span>';
+    for (var d = 1; d <= days; d++) {
+      var key = y + "-" + pad(m + 1) + "-" + pad(d);
+      var cls = "cal-d";
+      if (dates[key]) cls += " has";
+      if (key === pageDate) cls += " on";
+      if (key === today) cls += " today";
+      if (dates[key]) {
+        cells += '<a class="' + cls + '" href="' + urlOf(key) + '" title="' + dates[key] + ' 条深读">' + d + "</a>";
+      } else {
+        cells += '<span class="' + cls + '">' + d + "</span>";
+      }
+    }
+
+    var foot = '<div class="cal-foot"><a href="' + root + 'archive/index.html">全部归档</a>' +
+      (data.latest ? '<a href="' + urlOf(data.latest) + '">最新一期 →</a>' : "") + "</div>";
+
+    pop.innerHTML = head + wk + '<div class="cal-grid">' + cells + "</div>" + foot;
+    pop.querySelectorAll("[data-m]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        view = new Date(y, m + parseInt(b.getAttribute("data-m"), 10), 1);
+        render();
+      });
+    });
+  }
+
+  btn.addEventListener("click", function (e) { e.stopPropagation(); toggle(); });
+  pop.addEventListener("click", function (e) { e.stopPropagation(); });
+  document.addEventListener("click", function () { if (!pop.hidden) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) close(); });
+})();
