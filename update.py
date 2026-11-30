@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """每日更新一条龙：同步稿件 → 抓快讯 → 重建站点（可选提交 git）。
 
     python update.py                 # 全量更新
@@ -18,7 +18,7 @@ PY = sys.executable
 
 
 def run(script: str, *args: str) -> None:
-    print(f"\\n== {script} ==", flush=True)
+    print(f"\n== {script} ==", flush=True)
     code = subprocess.run([PY, str(ROOT / script), *args], cwd=ROOT).returncode
     if code != 0:
         print(f"!! {script} 失败（exit {code}），后面的步骤没有执行")
