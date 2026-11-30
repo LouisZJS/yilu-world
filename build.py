@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """静态站生成器（零第三方依赖）。
 
     python build.py            # 输出到 dist/
@@ -239,7 +239,7 @@ def shell(root: str, title: str, body: str, active: str, issue: int, today: str,
 {body}
 </div>
 {footer(root)}
-<script src="{root}app.js"></script>
+<script src="{root}app.js" defer></script>
 </body></html>'''
 
 
