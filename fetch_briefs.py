@@ -206,7 +206,9 @@ def main() -> None:
     merged.sort(key=lambda b: b.get("published") or b["collected_at"], reverse=True)
     merged = merged[: args.limit]
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+    out_path.write_text(
+        json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
+    )
     print(f"\n快讯 {today}: {len(fresh)} 新增 / {len(merged)} 总计 -> {out_path}")
 
 

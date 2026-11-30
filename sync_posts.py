@@ -236,7 +236,7 @@ def main() -> None:
             out = ROOT / "data" / "posts" / date
             out.mkdir(parents=True, exist_ok=True)
             (out / f"{slug}.json").write_text(
-                json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
             )
             made += 1
             print(f"  + {date} {body['column']} No.{body['issue']:03d}  {title}")
