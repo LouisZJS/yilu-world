@@ -1,0 +1,10 @@
+# 构建产物
+dist/
+
+# 本地截图 / 自检脚本
+_preview/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
