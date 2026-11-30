@@ -533,3 +533,264 @@ button{font:inherit;color:inherit}
 /* 头条标题略收，让「25万美元」尽量不被拆行 */
 .lead h1 { font-size: clamp(30px, 3.4vw, 44px); }
 @media (max-width: 600px) { .lead h1 { font-size: 28px; } }
+/* ================= 纸张 / 油墨 / 真正的印刷素材 ================= */
+
+html { background: #E8E0CB; }
+
+body {
+  background-color: var(--paper);
+  background-image: url("paper.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* 纸张边缘的压暗，像一叠纸放在桌上 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  background:
+    linear-gradient(90deg, rgba(58, 40, 18, .10), rgba(58, 40, 18, 0) 3.2%,
+                    rgba(58, 40, 18, 0) 96.8%, rgba(58, 40, 18, .10)),
+    linear-gradient(180deg, rgba(58, 40, 18, .06), rgba(58, 40, 18, 0) 120px);
+  mix-blend-mode: multiply;
+}
+
+/* 照片：灰阶 + 网点，像铅印 */
+.lead-media img, .card-thumb img, .hero img, .gallery img {
+  filter: grayscale(1) contrast(1.14) sepia(.08) brightness(.99);
+}
+.lead-media::after, .hero::after, .gallery figure::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  pointer-events: none;
+  background-image: url("halftone.png");
+  background-size: 6px 6px;
+  opacity: .30;
+  mix-blend-mode: multiply;
+}
+.gallery figure { position: relative; }
+.gallery figure::after { inset: 8px; }
+
+/* 头版图章：换成真的印章图 */
+.lead-media::before {
+  content: "";
+  width: 98px;
+  height: 49px;
+  border: 0;
+  padding: 0;
+  color: transparent;
+  background: url("stamp-touban.png") center / contain no-repeat;
+  top: -18px;
+  left: 12px;
+  transform: rotate(-2deg);
+  opacity: .95;
+  box-shadow: none;
+}
+
+/* 铅字压印的轻微凸感 */
+.mast-name a { text-shadow: 1px 1px 0 rgba(23, 19, 13, .10); }
+.lead h1, .post h1, .page-head h1 { text-shadow: .6px .6px 0 rgba(23, 19, 13, .08); }
+
+/* 栏目标签做成黑底白字，像报纸的版块旗 */
+.sec-head h2 {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 5px 12px 6px;
+  font-size: 20px;
+  line-height: 1.25;
+  letter-spacing: .14em;
+  transform: translateY(3px);
+}
+.sec-head h2::before { display: none; }
+
+/* 卡片两栏之间的竖栏线 */
+.cards { position: relative; }
+.cards::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  bottom: 12px;
+  border-left: 1px solid rgba(23, 19, 13, .20);
+  pointer-events: none;
+}
+
+/* 头条下方「本期要目」 */
+.lead-index {
+  margin: 18px 0 8px;
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+.lead-index .lab {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .22em;
+  color: var(--red);
+}
+.lead-index ol {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+}
+.lead-index li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px dotted var(--rule);
+  font-family: var(--serif);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.lead-index li:last-child { border-bottom: 0; }
+.lead-index a:hover { color: var(--red); }
+.lead-index em {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-style: normal;
+  letter-spacing: .08em;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+/* 文末「本期完」+ 方印 */
+.end-mark {
+  max-width: 740px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin: 26px 0 0;
+}
+.end-mark span {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .24em;
+  color: var(--dim);
+}
+.end-mark img {
+  width: 56px;
+  height: 56px;
+  opacity: .86;
+  transform: rotate(-3deg);
+}
+
+/* 日历弹层也像一张从本子上裁下来的纸 */
+.cal-pop {
+  background-image:
+    linear-gradient(rgba(241, 234, 216, .88), rgba(241, 234, 216, .88)),
+    url("paper.jpg");
+  background-size: cover;
+  transform: rotate(-.45deg);
+}
+
+/* 搜索遮罩铺满纸 */
+.search-mask {
+  background-image:
+    linear-gradient(rgba(232, 224, 203, .94), rgba(232, 224, 203, .94)),
+    url("paper.jpg");
+  background-size: cover;
+}
+
+@media (max-width: 820px) {
+  .cards::before { display: none; }
+}
+
+@media (max-width: 600px) {
+  .lead-index li { font-size: 13.5px; }
+  .end-mark img { width: 48px; height: 48px; }
+  body::after { background: linear-gradient(90deg, rgba(58,40,18,.08), transparent 4%, transparent 96%, rgba(58,40,18,.08)); }
+}
+.lead-media { position: relative; }
+.lead-media::before { z-index: 9 !important; pointer-events: none; }
+/* 图章改为真实 img，避免伪元素被封面图层盖住 */
+.lead-media::before { display: none; }
+.lead-stamp {
+  position: absolute;
+  top: -18px;
+  left: 12px;
+  width: 98px;
+  height: auto;
+  z-index: 9;
+  transform: rotate(-2deg);
+  pointer-events: none;
+  filter: none;
+}
+.lead-media::after, .hero::after, .gallery figure::after {
+  background-size: 8px 8px;
+  opacity: .16;
+}
+.lead-media img.lead-stamp {
+  width: 98px;
+  height: auto;
+  filter: none;
+  z-index: 9;
+}
+.lead-media::after, .hero::after, .gallery figure::after {
+  background-size: 6px 6px;
+  opacity: .10;
+}
+.lead { position: relative; }
+.lead-stamp { top: -18px; left: 12px; }
+/* 不用 mix-blend-mode：它会把封面变成独立混合层，反而盖住图章 */
+.lead-media::after, .hero::after, .gallery figure::after {
+  mix-blend-mode: normal;
+  opacity: .09;
+}
+/* 照片上的网点层会形成独立图层压住图章，直接去掉；封面本身已有网点底纹 */
+.lead-media::after, .hero::after, .gallery figure::after { display: none; }
+.lead-media img.lead-stamp {
+  width: 104px;
+  transform: rotate(0deg);
+}
+.lead-stamp { top: auto !important; left: auto !important; bottom: 8px; right: 8px; }
+/* 图章改回文字版：位置稳、对比够，和纸张更贴 */
+.lead-media::before {
+  display: block;
+  content: "头版";
+  width: auto;
+  height: auto;
+  top: -15px;
+  left: 10px;
+  padding: 7px 10px 6px;
+  border: 2px solid var(--red);
+  box-shadow: inset 0 0 0 1px var(--red);
+  background: rgba(232, 224, 203, .93);
+  color: var(--red);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .24em;
+  text-indent: .24em;
+  transform: rotate(-6deg);
+  opacity: .92;
+  z-index: 9;
+}
+.lead-stamp { display: none; }
+/* 图片正片叠底：白色融进纸色，像直接印在纸上 */
+.lead-media img, .card-thumb img, .hero img, .gallery img { mix-blend-mode: multiply; }
+/* 文末方印：CSS 直接画，缩到 54px 也不糊 */
+.end-mark .seal-char {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--red);
+  box-shadow: inset 0 0 0 1px var(--red);
+  color: var(--red);
+  font-family: var(--serif);
+  font-size: 29px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(-6deg);
+  opacity: .9;
+}

@@ -5,7 +5,7 @@
 
 - 线上地址：本地跑通，托管待定（见文末）
 - 技术栈：Python 3.10+ 标准库，零依赖；纯静态 HTML/CSS/JS
-- 版式：旧报纸（米黄新闻纸、宋体标题、朱红、网点图）；右上角日历可翻旧报
+- 版式：旧报纸（新闻纸纹理、宋体标题、朱红印章、图片正片叠底）；右上角日历可翻旧报
 - 数据：`data/posts/*.json`（深读）+ `data/briefs/*.json`（快讯）+ `data/headlines.json`（网站标题）
 
 ## 目录
@@ -22,7 +22,8 @@
 │  ├─ briefs/<date>.json           当天快讯数组
 │  └─ headlines.json               网站标题（按 id；与小红书标题分开）
 ├─ assets/img/<date>/              封面 / 信息图 / 对比图
-├─ static/                         style.css · app.js · favicon.svg
+├─ static/                         style.css · app.js · favicon.svg · paper.jpg
+├─ tools/make_textures.py          生成纸张/网点/印章素材（numpy + Pillow）
 ├─ dist/                           构建产物（不进 git，含 calendar.json）
 ```
 
@@ -106,6 +107,17 @@ python serve.py           # http://127.0.0.1:8765 预览
 `column`：`CZD` 财知道 / `QY` 前沿 / `CK` 此刻 / `LGC` 冷观察。
 `topics`：`ai` `chip` `space` `medtech` `bio` `material` `finance` `world` `health` `climate`。
 `role`：`cover`（封面，进入列表/头条）/ `data`（信息图）/ `split`（对比图）。
+
+## 纸张与印刷素材
+
+```powershell
+python tools/make_textures.py     # 需要 numpy + Pillow
+```
+
+- `static/paper.jpg`：1600² 新闻纸，纸浆不匀、纤维、霉斑、两圈咖啡渍；**不画贯穿整页的折痕**，避免在网页上压字。
+- `static/halftone.png`、`static/stamp-touban.png`、`static/seal.png`：备用印刷素材。
+  头版章与文末方印目前用 CSS 画（缩到 50px 也不糊），需要更强的做旧感时可换回图片。
+- 图片统一 `grayscale + 轻微 sepia + mix-blend-mode: multiply`，白色融进纸色，像直接印在纸上。
 
 ## 发布到线上（二选一）
 

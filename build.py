@@ -246,7 +246,7 @@ def footer(root: str) -> str:
     <p style="margin-top:10px"><a href="{root}feed.xml">RSS 订阅</a> · <a href="{root}archive/index.html">全部归档</a></p></div>
   <div class="legal">
     本站为个人观察与解读。新闻事实与图片版权归原出处，摘要仅用于评论与索引，点击可回到原文。
-    发现事实错误或版权问题，请在原文评论区留言，我会更正或删除。 · {SITE["name"]} · 2026
+    发现事实错误或版权问题，请在原文评论区留言，我会更正或删除。 · 第 01 版 · 责任编辑 驿路 · {SITE["name"]} · 2026
   </div>
 </div></footer>'''
 
@@ -309,12 +309,20 @@ def brief_row(root: str, b: dict, show_sum: bool = False) -> str:
 </li>'''
 
 
-def lead_block(root: str, p: dict) -> str:
+def lead_block(root: str, p: dict, others: list[dict] | None = None) -> str:
     c = COLUMNS[p["column"]]
     cov = cover_of(p)
     media = f'<a class="lead-media" href="{root}{post_url(p)}"><img src="{root}{cov["file"]}" alt="{e(headline(p))}"></a>' if cov else ""
     tk = takeaway_text(p)
     tk_html = f'<p class="lead-take"><span>关你什么事</span>{e(tk)}</p>' if tk else ""
+    picks = [x for x in (others or []) if x["id"] != p["id"]][:3]
+    idx_html = ""
+    if picks:
+        items = "".join(
+            f'<li><a href="{root}{post_url(x)}">{e(headline(x))}</a><em>{COLUMNS[x["column"]]["name"]}</em></li>'
+            for x in picks
+        )
+        idx_html = f'<div class="lead-index"><span class="lab">本期要目</span><ol>{items}</ol></div>'
     return f'''<section class="lead">
   {media}
   <div class="lead-body">
@@ -322,6 +330,7 @@ def lead_block(root: str, p: dict) -> str:
     <h1><a href="{root}{post_url(p)}">{e(headline(p))}</a></h1>
     <p class="dek">{e(p["lead"])}</p>
     {tk_html}
+    {idx_html}
     <div class="meta">{read_time(p)} 分钟阅读 · {len(p.get("sources", []))} 个信源</div>
     <a class="readmore" href="{root}{post_url(p)}">读全文 <span>→</span></a>
   </div>
@@ -336,7 +345,7 @@ def sec_head(title: str, more: str = "", more_url: str = "") -> str:
 # ---------------------------------------------------------------- 页面
 def build_index(posts: list[dict], briefs: list[dict], today: str, issue: int) -> str:
     root = ""
-    lead = lead_block(root, posts[0]) if posts else ""
+    lead = lead_block(root, posts[0], posts[1:]) if posts else ""
     rest = posts[1:7]
     cards = "".join(card(root, p) for p in rest)
     card_sec = sec_head("今日其余", "全部归档", "archive/index.html") + f'<div class="cards">{cards}</div>' if rest else ""
@@ -446,6 +455,7 @@ def build_post(p: dict, posts: list[dict], issue: int, today: str) -> str:
   {q_block}
   {gallery}
   <div class="sources"><b>来源</b>{src_html}</div>
+  <div class="end-mark"><span>本期完</span><i class="seal-char" aria-hidden="true">驿</i></div>
   <div class="post-nav">{nav_links}</div>
 </article>
 </div>'''
@@ -625,7 +635,7 @@ def main() -> None:
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
-    for name in ("style.css", "app.js", "favicon.svg"):
+    for name in ("style.css", "app.js", "favicon.svg", "paper.jpg", "halftone.png", "seal.png", "stamp-touban.png"):
         shutil.copyfile(ROOT / "static" / name, DIST / name)
     if (ROOT / "assets").exists():
         shutil.copytree(ROOT / "assets", DIST / "assets")
