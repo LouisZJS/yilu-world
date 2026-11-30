@@ -794,3 +794,5 @@ body::after {
   transform: rotate(-6deg);
   opacity: .9;
 }
+/* 图片底衬改成透明，正片叠底直接吃页面的纸色 */
+.lead-media, .hero, .gallery figure, .card-thumb { background: transparent; }
