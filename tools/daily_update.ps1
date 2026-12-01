@@ -36,7 +36,7 @@ if (Test-Path $tokenFile) {
     $t = ([IO.File]::ReadAllText($tokenFile)).Trim()
     $b64 = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes('LouisZJS:' + $t))
     $env:GIT_TERMINAL_PROMPT = '0'
-    $push = & git -c http.proxy=http://127.0.0.1:7877 -c https.proxy=http://127.0.0.1:7877 -c credential.helper= -c http.sslVerify=false ("-chttp.extraHeader=Authorization: Basic " + $b64) push origin main 2>&1
+    $push = & git -c http.proxy=http://127.0.0.1:7877 -c https.proxy=http://127.0.0.1:7877 -c credential.helper= -c http.sslVerify=false ("-c", ("http.extraHeader=Authorization: Basic " + $b64)) push origin main 2>&1
     Log ('push ' + ($push -join ' | '))
 } else {
     Log 'NO TOKEN, skip push'
