@@ -130,6 +130,14 @@ def parse_post(txt: Path) -> dict | None:
             takeaway = p
             paras.pop(i)
             break
+        # 有的稿子把「关你什么事」单独写成一行问句，答案在下一段
+        if re.match(r"^(那)?(它)?关你什么事\s*[？?：:]?$", p):
+            nxt = paras[i + 1] if i + 1 < len(paras) else ""
+            takeaway = nxt or p
+            paras.pop(i)
+            if nxt:
+                paras.pop(i)
+            break
     question = ""
     for i in range(len(paras) - 1, -1, -1):
         if paras[i].endswith("？") and len(paras[i]) <= 80:
