@@ -2,7 +2,7 @@
   "id": "2026-11-30-1630-lgc",
   "date": "2026-11-30",
   "slot": "16:30",
-  "published_at": "2026-11-30T15:30:00",
+  "published_at": "2026-11-30T15:21:00",
   "column": "LGC",
   "issue": 1,
   "kind": "deep",
@@ -61,6 +61,6 @@
     "published": true,
     "url": null
   },
-  "note": "",
-  "updated_at": "2026-12-01T00:28:01"
+  "note": "v3三图·曝光异常待查",
+  "updated_at": "2026-12-01T11:04:20"
 }
