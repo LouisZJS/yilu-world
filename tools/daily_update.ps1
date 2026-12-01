@@ -1,4 +1,4 @@
-param([ValidateSet('full','quick')]$Mode = 'full')
+﻿param([ValidateSet('full','quick')]$Mode = 'full')
 
 $root = 'D:\小红书ai专栏\看世界站'
 $py = 'D:\Learning\.venv\Scripts\python.exe'
