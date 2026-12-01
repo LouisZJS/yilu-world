@@ -15,6 +15,79 @@
     "collected_at": "2026-12-01T11:04:26"
   },
   {
+    "id": "bbc6d956c94af",
+    "date": "2026-12-01",
+    "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+    "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-01T04:05:05+00:00",
+    "summary": "好的系统基建，本来就该让开发者忘记基建的存在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:05"
+  },
+  {
+    "id": "b6164f22b1e1c",
+    "date": "2026-12-01",
+    "title": "免费第三方工具登场：优化英伟达 G-SYNC 与 VRR 体验，专治 OLED 游戏屏闪烁",
+    "url": "https://www.ithome.com/1/034/905.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T04:04:31+00:00",
+    "summary": "IT之家 12 月 1 日消息，科技媒体 Notebookcheck 昨日（11 月 30 日）发布博文，报道称开发者 Orbmu2k 推出名为…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
+  },
+  {
+    "id": "b3ee6e7376ec0",
+    "date": "2026-12-01",
+    "title": "支持自然语言问答：苹果海外版 HomePod mini 2 开启 Siri AI 支持",
+    "url": "https://www.ithome.com/1/034/895.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T03:52:30+00:00",
+    "summary": "IT之家 12 月 1 日消息，消息源 @aaronp613 今天（12 月 1 日）在 X 平台发布推文， 报道称在 HomePod Soft…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
+  },
+  {
+    "id": "b6180da1e92d4",
+    "date": "2026-12-01",
+    "title": "A股午评：超3900只个股飘绿，三大指数集体收跌",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740524.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T03:51:14+00:00",
+    "summary": "A股午评：超3900只个股飘绿，三大指数集体收跌；房地产领涨，海运、石油天然气、白酒上涨；通信设备、半导体、券商、贵金属下跌",
+    "topics": [
+      "finance",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
+    "id": "b4733adddbfa2",
+    "date": "2026-12-01",
+    "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "url": "https://www.qbitai.com/2026/12/514071.html",
+    "source": "量子位",
+    "published": "2026-12-01T03:45:57+00:00",
+    "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:01"
+  },
+  {
     "id": "b429870bfeac9",
     "date": "2026-12-01",
     "title": "感染了HIV≠得了艾滋病 很多人至今没分清",
@@ -28,6 +101,21 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-01T11:46:21"
+  },
+  {
+    "id": "bcc99e9ae3848",
+    "date": "2026-12-01",
+    "title": "曝英伟达 CEO 黄仁勋为首次美国国会委员会质询高强度排练，特朗普发声力挺老黄",
+    "url": "https://www.ithome.com/1/034/872.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T03:39:09+00:00",
+    "summary": "IT之家 12 月 1 日消息，据央视财经报道，当地时间 11 月 30 日，美国众议院外交事务委员会发言人表示， 英伟达 CEO 黄仁勋 12…",
+    "topics": [
+      "world",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
   },
   {
     "id": "b3a8a48124699",
@@ -58,6 +146,21 @@
     "collected_at": "2026-12-01T11:46:22"
   },
   {
+    "id": "bfdf87aaef14b",
+    "date": "2026-12-01",
+    "title": "机械革命上新三款无界 14X 轻薄本：H 365、H 449、8845HS 斗战版",
+    "url": "https://www.ithome.com/1/034/871.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T03:34:05+00:00",
+    "summary": "IT之家 12 月 1 日消息，机械革命 (Mechevo) 现已在电商平台上架 3 款无界 14X 家族轻薄笔记本电脑新品，分别是 搭载锐龙…",
+    "topics": [
+      "material",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
+  },
+  {
     "id": "b1071bddb7de1",
     "date": "2026-12-01",
     "title": "美军在加勒比海打击“贩毒船”致6人死亡",
@@ -70,6 +173,20 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-01T11:46:22"
+  },
+  {
+    "id": "b9ce2faabf54b",
+    "date": "2026-12-01",
+    "title": "牛津词典 2026 年度词揭晓：AI 生成的低质量宣传内容“Slopaganda”",
+    "url": "https://www.ithome.com/1/034/869.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T03:33:39+00:00",
+    "summary": "IT之家 12 月 1 日消息，Slopaganda（AI 低质宣传）获选 2026 年牛津年度词汇。这个词指利用人工智能生成低质量宣传内容，再…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
   },
   {
     "id": "b27d07ee121a5",
@@ -100,6 +217,20 @@
     "collected_at": "2026-12-01T11:46:21"
   },
   {
+    "id": "bddd78f856157",
+    "date": "2026-12-01",
+    "title": "单日大涨 15.9%，Anthropic 股价 IPO 以来首次突破 100 美元",
+    "url": "https://www.ithome.com/1/034/866.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T03:30:03+00:00",
+    "summary": "IT之家 12 月 1 日消息，近几周科技股大幅回调后，Anthropic 股价迎来反弹，自 IPO 以来首次突破 100 美元，与此同时，公司…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:09"
+  },
+  {
     "id": "b2bfb4c7737ff",
     "date": "2026-12-01",
     "title": "韩国江陵发生山火 受灾面积近30公顷",
@@ -126,6 +257,48 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-01T11:46:21"
+  },
+  {
+    "id": "b34b8716e6c96",
+    "date": "2026-12-01",
+    "title": "海南自贸港封关运作一年来开放活力持续迸发",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740496.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T03:23:55+00:00",
+    "summary": "中新网海口12月1日电 (张月和)海南省商务厅副厅长张跃强11月30日在“走进海南自由贸易港”中外记者见面会上说，海南自贸港封关运作一年来，以高…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
+    "id": "bfe1300cdc1e5",
+    "date": "2026-12-01",
+    "title": "天津FT账户上线银行增至12家 位居全国第2位",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740491.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T03:23:17+00:00",
+    "summary": "中新网天津12月1日电 (孙翼飞)记者从中国人民银行天津市分行获悉，截至目前，天津FT账户(自由贸易账户)上线银行已增至12家，位居全国第2位；…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
+    "id": "b947ecd7b6a78",
+    "date": "2026-12-01",
+    "title": "国内航线燃油附加费12月5日起上调 800公里以上航段涨至150元",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740509.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T03:22:11+00:00",
+    "summary": "本报记者 李乔宇",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
   },
   {
     "id": "bb031a5cf8437",
@@ -427,6 +600,34 @@
     "collected_at": "2026-12-01T11:46:22"
   },
   {
+    "id": "ba2eb276dabc0",
+    "date": "2026-12-01",
+    "title": "“弱光之美”摄影艺术巡回展在加德满都举行",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740423.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T02:17:47+00:00",
+    "summary": "中新网加德满都12月1日电 (记者 崔楠)“弱光之美”摄影艺术巡回展11月30日在尼泊尔首都加德满都举行。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
+    "id": "bf2c42e7f7691",
+    "date": "2026-12-01",
+    "title": "巴西副总统阿尔克明：巴中应深化合作互利共赢",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740367.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T02:16:17+00:00",
+    "summary": "中新社圣保罗11月30日电 (记者 林春茵)“在当前地缘冲突频发、保护主义不断抬头的国际形势下，巴西和中国应进一步深化合作，推动互利共赢。”巴西…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
     "id": "b2f6f9ba1ea20",
     "date": "2026-12-01",
     "title": "网络安全事件致案件管理系统瘫痪，美国库克县巡回法院暂时全面改用纸质办公",
@@ -455,6 +656,20 @@
     "collected_at": "2026-12-01T11:04:25"
   },
   {
+    "id": "bdb2140b9adc7",
+    "date": "2026-12-01",
+    "title": "巴黎上诉法院维持萨科齐在卡扎菲献金案中的有罪判决",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740366.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T02:09:33+00:00",
+    "summary": "中新社巴黎11月30日电 (记者 李洋)巴黎上诉法院当地时间11月30日宣布维持法国前总统萨科齐在涉嫌接受利比亚前领导人卡扎菲提供的竞选资金案中…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
+  },
+  {
     "id": "bbbacb82287de",
     "date": "2026-12-01",
     "title": "GPD WIN Mini Ultra 掌机国行预售启动：锐炫 G3 Extreme，到手价 9899 元",
@@ -467,6 +682,20 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-01T11:46:18"
+  },
+  {
+    "id": "bbdbce0a85f57",
+    "date": "2026-12-01",
+    "title": "德国11月通胀率降至2.6%",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740365.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T02:04:20+00:00",
+    "summary": "中新社柏林11月30日电 (记者 马秀秀)德国联邦统计局11月30日公布的初步数据显示，德国11月通胀率降至2.6%，相较10月的2.8%和9月…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-01T12:10:10"
   },
   {
     "id": "b8d10e97ba929",
@@ -625,234 +854,5 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-01T11:04:26"
-  },
-  {
-    "id": "bcc76c3bd29ec",
-    "date": "2026-12-01",
-    "title": "英特尔官宣 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00",
-    "url": "https://www.ithome.com/1/034/757.htm",
-    "source": "IT之家",
-    "published": "2026-11-30T20:12:18+00:00",
-    "summary": "IT之家 12 月 1 日消息，Intel（英特尔）当地时间 11 月 30 日宣布， 将在明年 1 月上旬的 CES 2027 消费电子展上举…",
-    "topics": [
-      "ai",
-      "chip"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:27"
-  },
-  {
-    "id": "b14f8238931a0",
-    "date": "2026-12-01",
-    "title": "血压达标率不足四成！多病共存时代，慢病防治怎么做",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/11/575590.shtm",
-    "source": "科学网",
-    "published": "2026-11-30T16:51:00+08:00",
-    "summary": "&nbsp; 随着人口老龄化及多重慢病危险因素长期累积，我国慢病防治面临多病共存、风险交织的复杂挑战。如何进一步推动防治关口前移，将早期风险识别…",
-    "topics": [
-      "bio"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:26"
-  },
-  {
-    "id": "bcb4fbd8b4397",
-    "date": "2026-12-01",
-    "title": "大学生阅读不应该“不学而有术”",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/11/575587.shtm",
-    "source": "科学网",
-    "published": "2026-11-30T16:49:00+08:00",
-    "summary": "&nbsp; “请帮我生成《追忆似水年华》的梗概。” “已思考（用时9秒）。” 仅需数秒，用户即可快速“读”完一部七卷体的巨作。近年来，随着人工…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:26"
-  },
-  {
-    "id": "b6726d98cb579",
-    "date": "2026-12-01",
-    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-    "url": "https://www.qbitai.com/2026/11/513962.html",
-    "source": "量子位",
-    "published": "2026-11-30T14:43:33+00:00",
-    "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "bb0c5b413ec73",
-    "date": "2026-12-01",
-    "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
-    "url": "http://www.geekpark.net/news/374702",
-    "source": "极客公园",
-    "published": "2026-11-30T14:14:42+00:00",
-    "summary": "头图来源： AI 生成 &nbsp; 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 Qu…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "baf4865958d03",
-    "date": "2026-12-01",
-    "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
-    "url": "http://www.geekpark.net/news/374703",
-    "source": "极客公园",
-    "published": "2026-11-30T14:10:44+00:00",
-    "summary": "&nbsp; 头图来源：智谱 &nbsp; 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "b68e9b112bacf",
-    "date": "2026-12-01",
-    "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
-    "url": "http://www.geekpark.net/news/374701",
-    "source": "极客公园",
-    "published": "2026-11-30T14:05:53+00:00",
-    "summary": "&nbsp; 头图来源：AI 生成 &nbsp; 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请…",
-    "topics": [
-      "ai",
-      "world"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "b5fbd812d130e",
-    "date": "2026-12-01",
-    "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-    "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-    "source": "SpaceNews",
-    "published": "2026-11-30T14:00:00+00:00",
-    "summary": "The Spanish company’s orbital transfer vehicle has reached a major opera…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-01T11:04:26"
-  },
-  {
-    "id": "be1da657e0df8",
-    "date": "2026-12-01",
-    "title": "全世界的密码学专家，被 AI 吓「应激」了",
-    "url": "http://www.geekpark.net/news/374698",
-    "source": "极客公园",
-    "published": "2026-11-30T12:52:45+00:00",
-    "summary": "作者｜桦林舞王 编辑｜靖宇 过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理门槛实在太高，整个行业形…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "b32fffe03f30e",
-    "date": "2026-12-01",
-    "title": "美团与字节豆包必有一战",
-    "url": "https://www.tmtpost.com/8222323.html",
-    "source": "钛媒体",
-    "published": "2026-11-30T12:27:46+00:00",
-    "summary": "外卖战之后，在AI对话框里重开一局。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:46:13"
-  },
-  {
-    "id": "bdaea3ff7b2d9",
-    "date": "2026-12-01",
-    "title": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
-    "url": "https://www.tmtpost.com/8222638.html",
-    "source": "钛媒体",
-    "published": "2026-11-30T12:27:42+00:00",
-    "summary": "AI 新故事，得借 DeepSeek 来圆。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:46:13"
-  },
-  {
-    "id": "be6a4624ac7c9",
-    "date": "2026-12-01",
-    "title": "创新药物研发要从临床需求出发",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/11/575565.shtm",
-    "source": "科学网",
-    "published": "2026-11-30T11:13:00+08:00",
-    "summary": "&nbsp; 据国家药监局药品审评中心《2025年度药品审评报告》，2025年我国批准1类创新药76个，其中新机制新靶点药物11个；据美国FDA…",
-    "topics": [
-      "bio",
-      "world"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:26"
-  },
-  {
-    "id": "b194d86ea479f",
-    "date": "2026-12-01",
-    "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-    "url": "https://www.qbitai.com/2026/11/513919.html",
-    "source": "量子位",
-    "published": "2026-11-30T08:52:41+00:00",
-    "summary": "",
-    "topics": [
-      "chip"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "b297bd97b89f7",
-    "date": "2026-12-01",
-    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-    "url": "https://www.qbitai.com/2026/11/513915.html",
-    "source": "量子位",
-    "published": "2026-11-30T08:37:57+00:00",
-    "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-    "topics": [
-      "medtech",
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:22"
-  },
-  {
-    "id": "b337b109b4c1d",
-    "date": "2026-12-01",
-    "title": "一家百年美妆公司的科技长期主义",
-    "url": "http://www.geekpark.net/news/374687",
-    "source": "极客公园",
-    "published": "2026-11-30T08:35:00+00:00",
-    "summary": "走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探…",
-    "topics": [
-      "finance",
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:46:10"
-  },
-  {
-    "id": "b4d968663f951",
-    "date": "2026-12-01",
-    "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
-    "url": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-11-30T08:34:20+00:00",
-    "summary": "vibe coding 的终点，是代码生成一切 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-01T11:04:23"
   }
 ]
