@@ -1,4 +1,5 @@
-﻿$ErrorActionPreference = 'Continue'
+﻿param([ValidateSet('full','quick')]$Mode = 'full')
+$ErrorActionPreference = 'Continue'
 $root = 'D:\小红书ai专栏\看世界站'
 $py = 'D:\Learning\.venv\Scripts\python.exe'
 $logDir = Join-Path $root 'logs'
