@@ -1,4 +1,6 @@
-﻿param([ValidateSet('full','quick')]$Mode = 'full')
+param([ValidateSet('full','quick')]$Mode = 'full')
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
+$OutputEncoding = [Text.Encoding]::UTF8
 $ErrorActionPreference = 'Continue'
 $root = 'D:\小红书ai专栏\看世界站'
 $py = 'D:\Learning\.venv\Scripts\python.exe'
@@ -18,10 +20,11 @@ Log "===== 开始 ====="
 Set-Location $root
 
 if ($Mode -eq 'quick') {
-    & $py update.py --no-fetch 2>&1 | Tee-Object -FilePath $log -Append | Out-Null
+    $out = & $py update.py --no-fetch 2>&1
 } else {
-    & $py update.py 2>&1 | Tee-Object -FilePath $log -Append | Out-Null
+    $out = & $py update.py 2>&1
 }
+$out | Out-File -FilePath $log -Append -Encoding UTF8
 Log "update.py exit=$LASTEXITCODE"
 
 # 有变化就提交并推送（无变化时 commit 会失败，这是正常的）
