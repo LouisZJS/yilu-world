@@ -1,0 +1,663 @@
+[
+  {
+    "id": "b9c31bb421943",
+    "date": "2026-12-02",
+    "title": "中老铁路开通运营满五年 “黄金大通道”效应持续显现",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741087.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-02T01:01:57+00:00",
+    "summary": "记者从国铁集团获悉，截至今天(2日)，中老铁路开通运营满五年，累计发送旅客超8200万人次、货物超9600万吨，“黄金大通道”辐射带动效应持续显…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b80036eb18520",
+    "date": "2026-12-02",
+    "title": "比尔·盖茨发文哀悼巴菲特：他的离世“让我心碎”",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741086.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-02T01:00:57+00:00",
+    "summary": "中新网12月2日电 美国知名投资人沃伦·巴菲特逝世后，美国微软公司创始人比尔·盖茨1日在社交媒体上发文表示哀悼。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b45edcf37226e",
+    "date": "2026-12-02",
+    "title": "Edge AI Daily 早报（12月2日）",
+    "url": "https://www.tmtpost.com/8224868.html",
+    "source": "钛媒体",
+    "published": "2026-12-02T00:55:01+00:00",
+    "summary": "前沿模型公司进入资本审慎期：OpenAI新一轮融资目标与估值双双下调，Anthropic将下一代模型预训练推迟至少六周并倡议为前沿AI设速度限制…",
+    "topics": [
+      "ai",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:12"
+  },
+  {
+    "id": "bd7de304683b0",
+    "date": "2026-12-02",
+    "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+    "url": "https://www.ithome.com/1/035/412.htm",
+    "source": "IT之家",
+    "published": "2026-12-02T00:42:33+00:00",
+    "summary": "IT之家 12 月 2 日消息，据央视新闻今天（2 日）上午报道，从正在北京举行的“人工智能 +”产业生态大会上了解到，“人工智能 + 制造”专…",
+    "topics": [
+      "ai",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "bf862bcbfdacf",
+    "date": "2026-12-02",
+    "title": "美国家长把谷歌告上法庭，要求禁止 Gemini 强制进入课堂",
+    "url": "https://www.ithome.com/1/035/411.htm",
+    "source": "IT之家",
+    "published": "2026-12-02T00:31:39+00:00",
+    "summary": "IT之家 12 月 2 日消息，据路透社报道，当地时间 1 日，一群家长将谷歌告上法庭，指控谷歌通过针对学校课堂产品的政策， 迫使学生使用 AI…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "b4cf8a3211dab",
+    "date": "2026-12-02",
+    "title": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元",
+    "url": "https://www.ithome.com/1/035/410.htm",
+    "source": "IT之家",
+    "published": "2026-12-02T00:28:20+00:00",
+    "summary": "IT之家 12 月 2 日消息，Meta 全新的拓麻歌子风格 AI 硬件 Muse Charm 本周正式开售，Meta 首席执行官马克 · 扎克…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "bc8128a5e3ed3",
+    "date": "2026-12-02",
+    "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+    "url": "http://www.geekpark.net/news/374758",
+    "source": "极客公园",
+    "published": "2026-12-02T00:26:51+00:00",
+    "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NV…",
+    "topics": [
+      "space",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:09"
+  },
+  {
+    "id": "b2040a8515bcf",
+    "date": "2026-12-02",
+    "title": "SpaceX 得州 Starmind 数据中心靠燃料电池供电，排污认定卡监管红线",
+    "url": "https://www.ithome.com/1/035/408.htm",
+    "source": "IT之家",
+    "published": "2026-12-02T00:20:30+00:00",
+    "summary": "IT之家 12 月 2 日消息，SpaceX 得州 Starmind 地面数据中心计划采用总装机 4.3 吉瓦的 Bloom 燃料电池供电，其提…",
+    "topics": [
+      "space",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "b2c8db1467125",
+    "date": "2026-12-02",
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "url": "https://www.qbitai.com/2026/12/514331.html",
+    "source": "量子位",
+    "published": "2026-12-02T00:05:16+00:00",
+    "summary": "明年要把72颗Rubin送进太空",
+    "topics": [
+      "ai",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:00"
+  },
+  {
+    "id": "b5abaaaf6b985",
+    "date": "2026-12-02",
+    "title": "Steam 2026 年 11 月软硬件调查报告发布：8GB 显存占比大涨、Win11 份额突破 73%",
+    "url": "https://www.ithome.com/1/035/406.htm",
+    "source": "IT之家",
+    "published": "2026-12-02T00:01:55+00:00",
+    "summary": "IT之家 12 月 2 日消息，Valve 公布了 2026 年 11 月 Steam 硬件和软件调查结果。整体来看，Windows 平台依旧占…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "bd5e8971d0cfd",
+    "date": "2026-12-02",
+    "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+    "url": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-01T23:51:55+00:00",
+    "summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fol…",
+    "topics": [
+      "space"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:11"
+  },
+  {
+    "id": "b0b82e8a51f0b",
+    "date": "2026-12-02",
+    "title": "算力超市，让用户省钱又省心",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741066.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T23:25:48+00:00",
+    "summary": "杭州市算力资源调度服务平台帮助中小企业“解渴”",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b9683d8b8e911",
+    "date": "2026-12-02",
+    "title": "美媒：“股神”巴菲特去世 享年96岁",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741065.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T23:23:00+00:00",
+    "summary": "中新网12月2日电 据美媒12月1日报道，伯克希尔·哈撒韦公司宣布，沃伦·E·巴菲特(Warren E. Buffett)已于今日平静离世，享年…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b0351eeffeb53",
+    "date": "2026-12-02",
+    "title": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”",
+    "url": "https://www.ithome.com/1/035/393.htm",
+    "source": "IT之家",
+    "published": "2026-12-01T23:21:21+00:00",
+    "summary": "IT之家 12 月 2 日消息，在华盛顿特区 GTC 大会期间，美国东部时间 12 月 1 日 15 点 40 分召开的《掌握你的智能：从开放模…",
+    "topics": [
+      "ai",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:15"
+  },
+  {
+    "id": "bfc79226d22d7",
+    "date": "2026-12-02",
+    "title": "【钛晨报】英伟达连发15篇文章，加码AI推理、太空算力与美国本土制造等；车企11月新能源交付量陆续揭晓；曝腾讯为买芯片将砍掉亏损业务",
+    "url": "https://www.tmtpost.com/8224734.html",
+    "source": "钛媒体",
+    "published": "2026-12-01T23:20:00+00:00",
+    "summary": "DeepSeek开源生产级昇腾推理代码；追觅回应“停摆”传闻；智元完成新一轮融资，估值突破600亿；证通电子：未与华为就昇腾、欧拉业务领域开展合…",
+    "topics": [
+      "chip",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:12"
+  },
+  {
+    "id": "b04a6be777653",
+    "date": "2026-12-02",
+    "title": "沃伦·巴菲特去世 终年96岁",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741063.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T23:14:38+00:00",
+    "summary": "当地时间12月1日，据美国方面消息，伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，终年96岁。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "bf9e87661b76b",
+    "date": "2026-12-02",
+    "title": "欧盟向海地追加450万欧元人道主义援助",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741055.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-01T22:58:41+00:00",
+    "summary": "中新社布鲁塞尔12月1日电 (记者 德永健)在海地人道主义局势持续恶化之际，欧盟12月1日宣布向海地追加450万欧元援助，帮助海地流离失所家庭和…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "bdb843313b245",
+    "date": "2026-12-02",
+    "title": "这位院士和学生打了20多年球",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575670.shtm",
+    "source": "科学网",
+    "published": "2026-12-01T21:01:00+08:00",
+    "summary": "&nbsp; 大三时，刘琪（化名）曾因在实验课上偷看美国篮球职业联赛（NBA）的比赛而被老师抓个正着。 作为学生，破坏课堂纪律自然不是什么好事，…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "ba2030ab744a1",
+    "date": "2026-12-02",
+    "title": "银发经济新算法：不只兜底，也要拉动",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741049.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T17:33:19+00:00",
+    "summary": "热评丨银发经济新算法：不只兜底，也要拉动",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b006bf8e1be0b",
+    "date": "2026-12-02",
+    "title": "一纸混动配额，治不好欧洲车企的“转型焦虑”",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741044.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-01T17:11:30+00:00",
+    "summary": "11月24日，欧盟公布混动汽车全球保障措施初裁，拟自12月1日起实施为期200天的临时配额。中国获得19.2万辆、折合年化35万辆的份额，在9个…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b469c1528d885",
+    "date": "2026-12-02",
+    "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+    "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+    "source": "SpaceNews",
+    "published": "2026-12-01T15:45:53+00:00",
+    "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, o…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "b86c7c4757897",
+    "date": "2026-12-02",
+    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "url": "https://www.qbitai.com/2026/12/514312.html",
+    "source": "量子位",
+    "published": "2026-12-01T15:03:19+00:00",
+    "summary": "“造车不是主要瓶颈了”",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:00"
+  },
+  {
+    "id": "b50923ab6eb73",
+    "date": "2026-12-02",
+    "title": "稳定支持下，他们以“慢功夫”啃下半导体光电领域“硬骨头”",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575648.shtm",
+    "source": "科学网",
+    "published": "2026-12-01T14:55:00+08:00",
+    "summary": "&nbsp; “拿到稳定支持之后，我们把它从碎片构想凝练成团队科研工作的核心主线，研究思路也随之发生了根本性改变。” 说这话的，是中国科学院半导…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "baa42329f0be6",
+    "date": "2026-12-02",
+    "title": "专利变红利，知产变资产",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575647.shtm",
+    "source": "科学网",
+    "published": "2026-12-01T14:51:00+08:00",
+    "summary": "&nbsp; 近日，记者跟随国家知识产权局“新闻发布地方行”采访团走进江西，在南昌、抚州探访企业车间、实验室，走进知识产权保护中心和田间地头。江…",
+    "topics": [
+      "material",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "bd4c909652fe7",
+    "date": "2026-12-02",
+    "title": "这台相机 能“看懂”皮肤",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575646.shtm",
+    "source": "科学网",
+    "published": "2026-12-01T14:47:00+08:00",
+    "summary": "&nbsp; 一台相机能为基层医疗做什么？中南大学电子信息学院副教授方靖岳带领团队，利用多光谱成像、人工智能等技术，研发了一款“光谱慧诊”皮肤肿…",
+    "topics": [
+      "medtech",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "b3a7afa9ec32e",
+    "date": "2026-12-02",
+    "title": "李立浧：国家强大是我毕生的追求",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575645.shtm",
+    "source": "科学网",
+    "published": "2026-12-01T14:45:00+08:00",
+    "summary": "&nbsp; “新能源发电量占全社会总电量比重超过50%，可以作为迈向能源强国的关键指标。”中国工程院院士、南方电网公司专家委名誉主任委员李立浧…",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "bc2b7035e2359",
+    "date": "2026-12-02",
+    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "url": "https://www.qbitai.com/2026/12/514272.html",
+    "source": "量子位",
+    "published": "2026-12-01T13:33:08+00:00",
+    "summary": "技术红利正在向建模之外的制作链条扩散。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:00"
+  },
+  {
+    "id": "b006223159b81",
+    "date": "2026-12-02",
+    "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+    "url": "http://www.geekpark.net/news/374752",
+    "source": "极客公园",
+    "published": "2026-12-01T13:28:22+00:00",
+    "summary": "&nbsp; 在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11…",
+    "topics": [
+      "ai",
+      "bio"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:09"
+  },
+  {
+    "id": "ba18697a74107",
+    "date": "2026-12-02",
+    "title": "专家：前列腺癌异质性大 “确诊即切”并非唯一解",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740871.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-01T12:14:21+00:00",
+    "summary": "中新网上海12月1日电 (记者 陈静)上海的泌尿外科专家徐磊1日对记者介绍，前列腺癌的特殊性在于异质性很大：绝大部分肿瘤很有“惰性”，可能十年都…",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b35fe342fba25",
+    "date": "2026-12-02",
+    "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+    "url": "http://www.geekpark.net/news/374751",
+    "source": "极客公园",
+    "published": "2026-12-01T12:01:09+00:00",
+    "summary": "作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次体验 LibTV 时，我…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:09"
+  },
+  {
+    "id": "ba1f4dedd73ef",
+    "date": "2026-12-02",
+    "title": "AI“掏空”消费电子",
+    "url": "https://www.tmtpost.com/8223875.html",
+    "source": "钛媒体",
+    "published": "2026-12-01T11:40:10+00:00",
+    "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:12"
+  },
+  {
+    "id": "be902508bace2",
+    "date": "2026-12-02",
+    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+    "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+    "source": "SpaceNews",
+    "published": "2026-12-01T11:00:00+00:00",
+    "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "b47f11c4af59c",
+    "date": "2026-12-02",
+    "title": "蚂蚁灵波掉下来的85%",
+    "url": "https://www.tmtpost.com/8216474.html",
+    "source": "钛媒体",
+    "published": "2026-12-01T10:38:56+00:00",
+    "summary": "大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:12"
+  },
+  {
+    "id": "b2fb6a8be83b8",
+    "date": "2026-12-02",
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "url": "https://www.qbitai.com/2026/12/514239.html",
+    "source": "量子位",
+    "published": "2026-12-01T10:30:08+00:00",
+    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:00"
+  },
+  {
+    "id": "b8040e07514b1",
+    "date": "2026-12-02",
+    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+    "url": "https://www.qbitai.com/2026/12/514193.html",
+    "source": "量子位",
+    "published": "2026-12-01T09:39:13+00:00",
+    "summary": "用更少的Token，兑现更强的智能。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:00"
+  },
+  {
+    "id": "b3f91041a4edc",
+    "date": "2026-12-02",
+    "title": "后 AI 时代，创造力即生产力",
+    "url": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-01T09:08:54+00:00",
+    "summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:11"
+  },
+  {
+    "id": "b48a5e45790a0",
+    "date": "2026-12-02",
+    "title": "心梗为啥总在卫生间“蹲点”",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740706.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-01T08:30:07+00:00",
+    "summary": "您知道吗，我们发生心肌梗死最多的地方，不是在公共场所，而是家里。我国研究发现，超过半数的心源性猝死发生在家里，只有35%至39%发生在医院。您猜…",
+    "topics": [
+      "health"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "bc0ab470725f6",
+    "date": "2026-12-02",
+    "title": "睡大觉别睡断片 最难拿捏的就是度",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740698.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-01T08:17:30+00:00",
+    "summary": "周六上午11点，窗帘缝里的光已经挪到了床脚。终于睡到“自然醒”，坐起来却头沉、口干、心慌，整整一下午脑子昏昏沉沉的，干什么都提不起劲儿，反应也比…",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "bef4cdbaf01cd",
+    "date": "2026-12-02",
+    "title": "健康体检项目，防强制也要防诱导",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740693.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-01T08:14:42+00:00",
+    "summary": "罗志华",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "b8691a53a2bd3",
+    "date": "2026-12-02",
+    "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+    "url": "http://www.geekpark.net/news/374731",
+    "source": "极客公园",
+    "published": "2026-12-01T05:58:59+00:00",
+    "summary": "作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:09"
+  },
+  {
+    "id": "bbc6d956c94af",
+    "date": "2026-12-02",
+    "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+    "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-01T04:05:05+00:00",
+    "summary": "好的系统基建，本来就该让开发者忘记基建的存在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:11"
+  },
+  {
+    "id": "b429870bfeac9",
+    "date": "2026-12-02",
+    "title": "感染了HIV≠得了艾滋病 很多人至今没分清",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740522.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-01T03:42:26+00:00",
+    "summary": "今天(12月1日)是第39个“世界艾滋病日”，主题为“健康优先，共建共享，终结艾滋”。联合国艾滋病规划署提出，世界有望在2030年实现终结艾滋病…",
+    "topics": [
+      "world",
+      "health"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:16"
+  },
+  {
+    "id": "bdc4ccae141ce",
+    "date": "2026-12-02",
+    "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+    "url": "http://www.geekpark.net/news/374705",
+    "source": "极客公园",
+    "published": "2026-12-01T00:20:38+00:00",
+    "summary": "黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:09"
+  },
+  {
+    "id": "b9c15d06bf629",
+    "date": "2026-12-02",
+    "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
+    "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-01T00:02:34+00:00",
+    "summary": "· Google 承认误封开发者账号，将扩大短信自助解封范围 · Cursor 桌面版更名为 Grok Build · 奕境汽车与宇树签约，机器…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-02T09:18:11"
+  },
+  {
+    "id": "b5fbd812d130e",
+    "date": "2026-12-02",
+    "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
+    "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+    "source": "SpaceNews",
+    "published": "2026-11-30T14:00:00+00:00",
+    "summary": "The Spanish company’s orbital transfer vehicle has reached a major opera…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-02T09:18:13"
+  },
+  {
+    "id": "b7c52e4e614e0",
+    "date": "2026-12-02",
+    "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+    "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+    "source": "SpaceNews",
+    "published": "2026-11-27T15:35:22+00:00",
+    "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2n…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-02T09:18:13"
+  }
+]
