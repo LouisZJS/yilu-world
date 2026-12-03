@@ -169,7 +169,7 @@ def load_posts() -> list[dict]:
             items.append(json.loads(p.read_text(encoding="utf-8")))
         except Exception as exc:
             print(f"  ! 跳过 {p.name}: {exc}")
-    items.sort(key=lambda x: (x.get("published_at", ""), x.get("slot", "")), reverse=True)
+    items.sort(key=lambda x: (x.get("date", ""), x.get("published_at", ""), x.get("slot", "")), reverse=True)
     return items
 
 
@@ -222,7 +222,7 @@ def header(root: str, active: str, issue: int, today: str, page_date: str | None
     </div>
   </div>
   <div class="mast-name"><a href="{root}index.html">{SITE["name"]}</a></div>
-  <div class="mast-sub">{SITE["tagline"]}</div>
+  <div class="mast-motto">{SITE["tagline"]}</div>
   <div class="rule-double"></div>
 </header>
 {nav(root, active)}'''
@@ -371,9 +371,13 @@ def build_index(posts: list[dict], briefs: list[dict], today: str, issue: int) -
 
     body = f'''<div class="wrap">
 <div class="ticker">
-  <span><i class="live"></i>今日 <b>{len(deep_today)}</b> 条深读 · <b>{len(brief_today)}</b> 条快讯</span>
+  <span><b class="tk-tag">快讯</b><i class="live"></i>今日 <b>{len(deep_today)}</b> 条深读 · <b>{len(brief_today)}</b> 条快讯</span>
   <span>最近更新 {hhmm(posts[0]["published_at"]) if posts else "—"} · 北京时间</span>
 </div>
+<section class="report-art">
+  <img src="hero-forward.jpg" alt="本报题图：工业与人群木刻" loading="lazy">
+  <div class="art-cap"><span>本报题图</span><span>木刻 · 版画</span></div>
+</section>
 {lead}
 {card_sec}
 <div class="home-grid" style="margin-top:46px">
@@ -635,7 +639,7 @@ def main() -> None:
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
-    for name in ("style.css", "app.js", "favicon.svg", "paper.jpg", "halftone.png", "seal.png", "stamp-touban.png"):
+    for name in ("style.css", "app.js", "favicon.svg", "paper.jpg", "halftone.png", "seal.png", "stamp-touban.png", "hero-forward.jpg", "hero-forward-small.jpg"):
         shutil.copyfile(ROOT / "static" / name, DIST / name)
     if (ROOT / "assets").exists():
         shutil.copytree(ROOT / "assets", DIST / "assets")
