@@ -375,7 +375,7 @@ def build_index(posts: list[dict], briefs: list[dict], today: str, issue: int) -
   <span>最近更新 {hhmm(posts[0]["published_at"]) if posts else "—"} · 北京时间</span>
 </div>
 <section class="report-art">
-  <img src="hero-forward.jpg" alt="本报题图：工业与人群木刻" loading="lazy">
+  <picture><source media="(max-width:820px)" srcset="hero-forward-small.jpg"><img src="hero-forward.jpg" alt="本报题图：工业与人群木刻" loading="lazy"></picture>
   <div class="art-cap"><span>本报题图</span><span>木刻 · 版画</span></div>
 </section>
 {lead}
