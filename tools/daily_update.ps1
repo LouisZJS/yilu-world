@@ -1,4 +1,4 @@
-param([ValidateSet('full','quick')]$Mode = 'full')
+﻿param([ValidateSet('full','quick')]$Mode = 'full')
 
 $root = 'D:\小红书ai专栏\看世界站'
 $py = 'D:\Learning\.venv\Scripts\python.exe'
@@ -15,6 +15,10 @@ Get-ChildItem -Path (Join-Path $root '.git') -Filter '*.lock' -ErrorAction Silen
 
 Log '===== START ====='
 Set-Location $root
+try {
+    & $py 'D:\小红书ai专栏\_底座\fix_xhs_prompts.py' 2>&1 | Out-Null
+    Log 'xhs prompts normalized'
+} catch { Log ('xhs prompt fix failed: ' + $_) }
 
 if ($Mode -eq 'quick') {
     $out = & $py update.py --no-fetch 2>&1
