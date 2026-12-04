@@ -92,7 +92,7 @@ def parse_source_line(line: str) -> list[dict]:
 
 
 def parse_post(txt: Path) -> dict | None:
-    raw = txt.read_text(encoding="utf-8").strip()
+    raw = txt.read_text(encoding="utf-8-sig").strip()
     lines = [ln.strip() for ln in raw.splitlines() if ln.strip()]
     if not lines:
         return None
@@ -209,6 +209,8 @@ def main() -> None:
                 continue
             key = (date, body["column"], body["issue"])
             meta = titles.get(key, {})
+            if not meta:
+                continue
             slug = f"{date}-{txt.stem}"
             title = meta.get("title") or body["lead"][:24]
             pub_time = meta.get("time") or body["slot"]

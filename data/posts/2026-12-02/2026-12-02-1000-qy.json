@@ -2,11 +2,11 @@
   "id": "2026-12-02-1000-qy",
   "date": "2026-12-02",
   "slot": "10:00",
-  "published_at": "2026-12-02T10:00:00",
+  "published_at": "2026-12-02T12:56:00",
   "column": "QY",
   "issue": 3,
   "kind": "deep",
-  "title": "12 月 1 日，DeepSeek 开源了 De",
+  "title": "DeepSeek开源了推理代码，277毫秒出首字",
   "lead": "12 月 1 日，DeepSeek 开源了 DeepInfer 在华为昇腾平台上的生产级推理代码。随代码一起给出的，是一组不太像宣传材料的数字：平均 98K Tokens 的输入长度下，模型首字时延 P50 是 277 毫秒，单流输出 138 Tokens/s。",
   "body": [
     "为什么这组数字值得单独拎出来？",
@@ -57,9 +57,9 @@
     }
   ],
   "xhs": {
-    "published": false,
+    "published": true,
     "url": null
   },
   "note": "",
-  "updated_at": "2026-12-02T09:52:49"
+  "updated_at": "2026-12-04T08:08:20"
 }
