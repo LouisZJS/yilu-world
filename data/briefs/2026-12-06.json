@@ -1,0 +1,661 @@
+[
+  {
+    "id": "b3d8e5a451af6",
+    "date": "2026-12-06",
+    "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-06T02:13:19+00:00",
+    "summary": "中新网12月6日电 综合美媒报道，近日，美国多地发生枪击事件。美国宾夕法尼亚州警方称，当地时间5日上午费城东北部一处住宅区内发生枪击案，造成一名…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "ba7bbcb6cb7f7",
+    "date": "2026-12-06",
+    "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
+    "url": "https://www.ithome.com/1/037/607.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T02:06:15+00:00",
+    "summary": "IT之家 12 月 6 日消息，咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系、具备…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "be2e763cad66e",
+    "date": "2026-12-06",
+    "title": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片",
+    "url": "https://www.ithome.com/1/037/605.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T01:57:41+00:00",
+    "summary": "IT之家 12 月 6 日消息，台积电首席执行官魏哲家（ C.C . Wei）开玩笑说，他每一次和美国总统唐纳德 · 特朗普（Donald Tr…",
+    "topics": [
+      "world",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "beed1d05d1c16",
+    "date": "2026-12-06",
+    "title": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型",
+    "url": "https://www.ithome.com/1/037/603.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T01:56:23+00:00",
+    "summary": "IT之家 12 月 6 日消息，据 IGN 报道，威世智（Wizards of the Coast）宣布收购桌面游戏定制模型平台 Hero Fo…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bfd53ecc3b8f7",
+    "date": "2026-12-06",
+    "title": "Edge AI Daily 早报（12月6日）",
+    "url": "https://www.tmtpost.com/8230339.html",
+    "source": "钛媒体",
+    "published": "2026-12-06T01:47:01+00:00",
+    "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家…",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:42"
+  },
+  {
+    "id": "b7a3ac9dd618a",
+    "date": "2026-12-06",
+    "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-06T01:46:40+00:00",
+    "summary": "作者：刘晓洁",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bcccfcf29f568",
+    "date": "2026-12-06",
+    "title": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
+    "url": "https://www.ithome.com/1/037/599.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T01:39:17+00:00",
+    "summary": "IT之家 12 月 6 日消息，一名任职于 Anthropic 的数学家上个月利用 Claude，破解了数学界最知名的未解难题。不过为这道难题设…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bbbca6fe6af69",
+    "date": "2026-12-06",
+    "title": "从技术突破到场景落地：AIE电子展见证中国智造“加速跑”",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743581.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-06T01:26:34+00:00",
+    "summary": "中新网珠海12月6日电 (记者 邓媛雯)智能机器人不仅可以进行工业产线作业，而且还可以成长为智能陪伴伙伴，智能配送车也即将驶上横琴街头……12月…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b48dc4711023e",
+    "date": "2026-12-06",
+    "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-06T01:26:18+00:00",
+    "summary": "中新网广西钦州12月6日电(记者 杨陈)2026年广西智慧农业(数字乡村)创新大赛成果交流暨合作签约活动5日在广西钦州市举行。获奖团队代表、投融…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b25f817c680fa",
+    "date": "2026-12-06",
+    "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-06T01:26:02+00:00",
+    "summary": "中新网12月6日电 综合日媒报道，当地时间12月5日，日本市民团体在北海道上富良野町举行抗议活动，反对日本将在当地部署远程导弹“25式高速滑翔弹…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b1f4a556132d5",
+    "date": "2026-12-06",
+    "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+    "url": "https://www.tmtpost.com/8230262.html",
+    "source": "钛媒体",
+    "published": "2026-12-06T01:25:38+00:00",
+    "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:42"
+  },
+  {
+    "id": "b2769eb4aa7b0",
+    "date": "2026-12-06",
+    "title": "我国海上风电装机容量突破 5000 万千瓦，占全球比重超过一半",
+    "url": "https://www.ithome.com/1/037/595.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T01:24:18+00:00",
+    "summary": "IT之家 12 月 6 日消息，根据国家能源局统计数据，截至 2026 年 10 月底，我国海上风电累计装机容量达到 5127 万千瓦，新增装机…",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b90744ee17ff0",
+    "date": "2026-12-06",
+    "title": "汽车出口专列破万，铁路运车的生意变天了",
+    "url": "https://www.tmtpost.com/8230329.html",
+    "source": "钛媒体",
+    "published": "2026-12-06T01:14:46+00:00",
+    "summary": "整车出口斜率放缓后，押注动力电池。",
+    "topics": [
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:42"
+  },
+  {
+    "id": "bd4477a26613f",
+    "date": "2026-12-06",
+    "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+    "url": "https://www.ithome.com/1/037/593.htm",
+    "source": "IT之家",
+    "published": "2026-12-06T01:06:23+00:00",
+    "summary": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b05045a4f5b3d",
+    "date": "2026-12-06",
+    "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-06T01:00:35+00:00",
+    "summary": "中新网12月6日电 综合美媒报道，美国得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑5日被执行死刑。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bd31d05ecf2f3",
+    "date": "2026-12-06",
+    "title": "“算力金属”爆发，价格大涨350%！",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-06T00:49:04+00:00",
+    "summary": "AI算力产业链，带动“算力金属”需求。",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b94dae399b7c0",
+    "date": "2026-12-06",
+    "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+    "url": "http://www.geekpark.net/news/374941",
+    "source": "极客公园",
+    "published": "2026-12-06T00:38:58+00:00",
+    "summary": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Ant…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:40"
+  },
+  {
+    "id": "bdb588c43348a",
+    "date": "2026-12-06",
+    "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+    "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-05T23:42:33+00:00",
+    "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:41"
+  },
+  {
+    "id": "ba2356c3bc5c8",
+    "date": "2026-12-06",
+    "title": "柬埔寨推出夜游吴哥活动吸引游客",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743563.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-05T23:21:18+00:00",
+    "summary": "中新社金边12月5日电 (张安琪 杨强)当地时间12月5日晚，“吴哥璀璨之夜”活动正式在柬埔寨暹粒省举行。此次活动将吴哥古迹与现代灯光艺术相结合…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bc7b4982b3ced",
+    "date": "2026-12-06",
+    "title": "陈正超：筑牢阻断艾滋病母婴传播“围产防线”",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575889.shtm",
+    "source": "科学网",
+    "published": "2026-12-05T21:07:00+08:00",
+    "summary": "&nbsp; 随着抗病毒治疗技术的飞跃发展与国家预防艾滋病母婴传播体系的日益完善，人类免疫缺陷病毒（HIV）感染不再是女性生育健康不可逾越的鸿沟…",
+    "topics": [
+      "health",
+      "bio"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:43"
+  },
+  {
+    "id": "bea449e132554",
+    "date": "2026-12-06",
+    "title": "王萍：如何划分HIV感染者生育权的安全边界",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575888.shtm",
+    "source": "科学网",
+    "published": "2026-12-05T21:07:00+08:00",
+    "summary": "&nbsp; 当规范治疗已经能够把病毒传播风险降至很低，HIV感染是否仍应成为辅助生殖的一概禁忌？答案不宜停留在简单的“允许”或“禁止”之间。更…",
+    "topics": [
+      "health",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:43"
+  },
+  {
+    "id": "b1f59f91b5bf5",
+    "date": "2026-12-06",
+    "title": "张迪：让科学与善意触及所有感染者",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575887.shtm",
+    "source": "科学网",
+    "published": "2026-12-05T21:06:00+08:00",
+    "summary": "&nbsp; 医学能够帮助HIV感染者实现生育愿望并降低母婴传播风险，但检测、治疗、生育评估、孕产期管理和婴儿随访，需要政府、机构和医学专业人员…",
+    "topics": [
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:43"
+  },
+  {
+    "id": "b5085719473cb",
+    "date": "2026-12-06",
+    "title": "邓成艳：医学进步为HIV人群打开“生育门”",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575886.shtm",
+    "source": "科学网",
+    "published": "2026-12-05T21:05:00+08:00",
+    "summary": "&nbsp; 感染HIV，是否就意味着与为人父母无缘？四十年前，答案是沉重的。 今天，医学给出了截然不同的回答。从高效抗逆转录病毒治疗到“U=U…",
+    "topics": [
+      "health",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:43"
+  },
+  {
+    "id": "be59174e4ab5b",
+    "date": "2026-12-06",
+    "title": "罕见病救治的证据范式之变",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575885.shtm",
+    "source": "科学网",
+    "published": "2026-12-05T21:05:00+08:00",
+    "summary": "&nbsp; 在传统药物研发中，“随机对照试验”（RCT）是评价药物有效性与安全性的重要证据来源。然而，当人类医学迈入基因编辑与精准干预的“N-…",
+    "topics": [
+      "bio",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:43"
+  },
+  {
+    "id": "bbed498cab94e",
+    "date": "2026-12-06",
+    "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+    "url": "http://www.geekpark.net/news/374938",
+    "source": "极客公园",
+    "published": "2026-12-05T14:16:46+00:00",
+    "summary": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都…",
+    "topics": [
+      "ai",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:40"
+  },
+  {
+    "id": "bf564aadea05a",
+    "date": "2026-12-06",
+    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+    "url": "https://www.tmtpost.com/8230137.html",
+    "source": "钛媒体",
+    "published": "2026-12-05T10:55:48+00:00",
+    "summary": "AI砸出来的坑，谁来填?",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:42"
+  },
+  {
+    "id": "bf1018bf3c824",
+    "date": "2026-12-06",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
+    "source": "量子位",
+    "published": "2026-12-05T09:22:59+00:00",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:38"
+  },
+  {
+    "id": "b2f9977451e71",
+    "date": "2026-12-06",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "source": "量子位",
+    "published": "2026-12-05T09:19:34+00:00",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:38"
+  },
+  {
+    "id": "b542798f14705",
+    "date": "2026-12-06",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "source": "量子位",
+    "published": "2026-12-05T09:13:19+00:00",
+    "summary": "1999年，Agent就得有记忆了",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:38"
+  },
+  {
+    "id": "bd2907acbee62",
+    "date": "2026-12-06",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "url": "https://www.qbitai.com/2026/12/515507.html",
+    "source": "量子位",
+    "published": "2026-12-05T09:05:18+00:00",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:38"
+  },
+  {
+    "id": "b892e29ea5d34",
+    "date": "2026-12-06",
+    "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+    "url": "http://www.geekpark.net/news/374937",
+    "source": "极客公园",
+    "published": "2026-12-05T08:44:58+00:00",
+    "summary": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推…",
+    "topics": [
+      "chip",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:40"
+  },
+  {
+    "id": "bf0a5a7c774e2",
+    "date": "2026-12-06",
+    "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
+    "url": "http://www.geekpark.net/news/374936",
+    "source": "极客公园",
+    "published": "2026-12-05T08:42:48+00:00",
+    "summary": "排序按照拼音/英文首字母顺序 过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。 到 2026 年，AI 早就不只是一…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:40"
+  },
+  {
+    "id": "b00439b049f60",
+    "date": "2026-12-06",
+    "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+    "url": "http://www.geekpark.net/news/374935",
+    "source": "极客公园",
+    "published": "2026-12-05T08:38:28+00:00",
+    "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:40"
+  },
+  {
+    "id": "b8f3ce027043b",
+    "date": "2026-12-06",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "url": "https://www.qbitai.com/2026/12/515458.html",
+    "source": "量子位",
+    "published": "2026-12-05T07:43:14+00:00",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:38"
+  },
+  {
+    "id": "bea3ef5860f00",
+    "date": "2026-12-06",
+    "title": "冬天手脚冰凉、颈肩僵硬，这样让身体“回暖”",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743276.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-05T05:49:44+00:00",
+    "summary": "【健·妙招】",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b24c05a02d8f0",
+    "date": "2026-12-06",
+    "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+    "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-05T04:00:48+00:00",
+    "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:41"
+  },
+  {
+    "id": "b0ca42bc58c08",
+    "date": "2026-12-06",
+    "title": "用了 AI 之后，我变得不幸福了",
+    "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-05T02:03:35+00:00",
+    "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:41"
+  },
+  {
+    "id": "b2fe2d14a4cca",
+    "date": "2026-12-06",
+    "title": "这个小动作能防血栓、控血糖！躺着也能练",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743158.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-05T00:58:07+00:00",
+    "summary": "防血栓、辅助控制血糖、健脾和胃……一个看似不起眼的小动作——踮脚，经常做，好处真不少。",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bbe889b78e0fe",
+    "date": "2026-12-06",
+    "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+    "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-05T00:28:37+00:00",
+    "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:41"
+  },
+  {
+    "id": "bff2a7b409ea1",
+    "date": "2026-12-06",
+    "title": "血压防线前移，别忽视这张“黄牌”警示",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743143.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-04T23:30:48+00:00",
+    "summary": "不少人习惯把量血压当成一次“过关检查”：数值没达到140/90毫米汞柱，心里的石头就落了地。国际高血压学会近期发布的《2026版全球高血压实践指…",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b2ee62262e1f8",
+    "date": "2026-12-06",
+    "title": "长期补维生素D会过量吗？专家：要避开这些误区",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743141.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-04T23:26:16+00:00",
+    "summary": "日前，一组报道解答了网友关于“北纬35度以上地区冬季晒太阳能否补充维生素D”的疑问。专家表示，冬天在北纬35度以上地区晒太阳，能够补充一定量的维…",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b374a85917111",
+    "date": "2026-12-06",
+    "title": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-04T16:12:30+00:00",
+    "summary": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
+    "topics": [
+      "health"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b550afc769ad8",
+    "date": "2026-12-06",
+    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+    "source": "SpaceNews",
+    "published": "2026-12-03T18:19:00+00:00",
+    "summary": "SPARK, the formally verifiable subset of the Ada language, has been adop…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b0b88c2f9c057",
+    "date": "2026-12-06",
+    "title": "The threats to space and the space industry in 2027",
+    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+    "source": "SpaceNews",
+    "published": "2026-12-03T16:44:38+00:00",
+    "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO o…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "bc0e9ee246e28",
+    "date": "2026-12-06",
+    "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+    "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+    "source": "SpaceNews",
+    "published": "2026-12-03T02:00:00+00:00",
+    "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak Int…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-06T10:38:44"
+  },
+  {
+    "id": "b5f1818a3af08",
+    "date": "2026-12-06",
+    "title": "Basalt Space: Why we’re here.",
+    "url": "https://spacenews.com/basalt-space-why-were-here/",
+    "source": "SpaceNews",
+    "published": "2026-12-02T14:00:00+00:00",
+    "summary": "Bringing scalable space to market. It’s been an exciting year for space.…",
+    "topics": [
+      "space"
+    ],
+    "lang": "en",
+    "collected_at": "2026-12-06T10:38:44"
+  }
+]
