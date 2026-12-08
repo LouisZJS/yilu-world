@@ -1,5 +1,418 @@
 [
   {
+    "id": "b710f538c9e0f",
+    "date": "2026-12-08",
+    "title": "莫让民心桥沦为闹心桥",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744741.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-08T03:54:31+00:00",
+    "summary": "一座桥，投资4.8亿元，双向八车道，横跨渭河，体量规格至今仍是渭河流域同类型桥梁之最。很难想象，十年前建好的大桥至今没有通车。",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "b200f44251d79",
+    "date": "2026-12-08",
+    "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
+    "url": "https://www.ithome.com/1/038/482.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:53:28+00:00",
+    "summary": "IT之家 12 月 8 日消息，科技媒体 Wccftech 昨日（12 月 7 日）发布博文，报道称索尼互动娱乐（SIE）获批公示一项新专利，…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b564f0b03fcbc",
+    "date": "2026-12-08",
+    "title": "涉人工智能，英伟达、OpenAI和微软正组建联盟",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-08T03:48:51+00:00",
+    "summary": "中新网12月8日电 据路透社7日报道，英伟达、微软和OpenAI正组建一个联盟，帮助用户在不同人工智能(AI)智能体之间交换数据。",
+    "topics": [
+      "ai",
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "b81b4ede8cbe3",
+    "date": "2026-12-08",
+    "title": "2027 款岚图泰山上市：120 度宁德时代电池、后轮转向加持，42.99 万元",
+    "url": "https://www.ithome.com/1/038/480.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:48:39+00:00",
+    "summary": "IT之家 12 月 8 日消息，2027 款岚图泰山于今天（8 日）上午正式上市，新车提供 1 款配置，上市指导价 42.99 万元。 据IT之…",
+    "topics": [
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b3c499a12ad19",
+    "date": "2026-12-08",
+    "title": "三星 Galaxy S27 Ultra 手机认证曝光，国际版恐无缘 5G 毫米波",
+    "url": "https://www.ithome.com/1/038/469.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:43:03+00:00",
+    "summary": "IT之家 12 月 8 日消息，科技媒体 sammyguru 今天（12 月 8 日）发布博文，报道称三星 Galaxy S27 系列 4 款机…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b55579fe87f76",
+    "date": "2026-12-08",
+    "title": "亿万富翁投资人马克 · 库班吐槽 AI 智能体：能帮忙处理工作，也带来不少麻烦",
+    "url": "https://www.ithome.com/1/038/456.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:38:33+00:00",
+    "summary": "IT之家 12 月 8 日消息，亿万富翁投资人马克 · 库班于 7 日在 X 平台发文感叹，让 AI 智能体接管自己的待办事项，也会带来意想不到…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b4204384f679b",
+    "date": "2026-12-08",
+    "title": "智界汽车第20万台车辆交付，三年构建覆盖轿车、SUV、MPV的产品矩阵",
+    "url": "https://www.ithome.com/1/038/450.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:36:59+00:00",
+    "summary": "IT之家 12 月 8 日消息，12 月 8 日，智界在超级工厂举行第 20 万台车辆交付仪式。本次交付，中国奥运游泳冠军张雨霏等作为车主代表出…",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "bd739ce17888b",
+    "date": "2026-12-08",
+    "title": "就黄仁勋复职 英伟达股东起诉董事会",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744729.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-08T03:33:30+00:00",
+    "summary": "中新网12月8日电 据路透社报道，近日，英伟达一名股东起诉公司董事会，指控英伟达董事会在黄仁勋及其婚外情曝光后，仍重新任命他出任首席执行官，违反…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "ba99e886f2a79",
+    "date": "2026-12-08",
+    "title": "季报提交期限临近，消息称英伟达部分董事会成员倾向再度延期",
+    "url": "https://www.ithome.com/1/038/430.htm",
+    "source": "IT之家",
+    "published": "2026-12-08T03:29:40+00:00",
+    "summary": "IT之家 12 月 8 日消息，据 Semafor 报道，知情人士透露，英伟达的部分董事会成员对赶在监管期限前提交公司延迟的季度申报文件持谨慎态…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b04d27944be3f",
+    "date": "2026-12-08",
+    "title": "东北全面振兴十年 累计进出口近12万亿元",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744721.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-08T03:23:25+00:00",
+    "summary": "加快东北老工业基地全面振兴是完善我国对外开放战略布局的重要部署。全面深化改革、扩大开放是振兴东北老工业基地的治本之策。沈阳海关数据显示，东北全面…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "bccff509731ae",
+    "date": "2026-12-08",
+    "title": "焦点访谈｜瞄准产业前沿 校企打通就业“最后一公里”",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744720.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-08T03:23:21+00:00",
+    "summary": "央视网消息(焦点访谈)：这两年，我国战略性新兴产业、创新型产业和先进制造业的发展日新月异，与产业贴得最近的职业教育又该往哪走？近日，全国高等职业…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "bac629c98bd25",
+    "date": "2026-12-08",
+    "title": "二〇二六中国经济高频词",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744714.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-08T03:14:59+00:00",
+    "summary": "先进制造业",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "ba41236be00cb",
+    "date": "2026-12-08",
+    "title": "万斯回应美军机坠毁：美国尚未进入大规模作战行动阶段",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-08T03:09:35+00:00",
+    "summary": "中新网12月8日电 据路透社报道，美国副总统万斯当地时间7日表示，美国空军一架F-16战机4日在霍尔木兹海峡附近坠毁，显示该地区活动有所加剧，但…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "b2b27ad9b25a6",
+    "date": "2026-12-08",
+    "title": "2026年“中华文化大乐园”印度尼西亚泗水园开幕",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744699.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-08T02:59:56+00:00",
+    "summary": "中新网雅加达12月8日电 当地时间12月7日，2026年“中华文化大乐园”印度尼西亚泗水园正式开幕。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:17"
+  },
+  {
+    "id": "b904177cfd21a",
+    "date": "2026-12-08",
+    "title": "特斯拉和SpaceX因估值僵局终止合并谈判",
+    "url": "https://www.tmtpost.com/8231964.html",
+    "source": "钛媒体",
+    "published": "2026-12-08T02:59:17+00:00",
+    "summary": "特斯拉与SpaceX史上最大合并案因估值控制权分歧终止。",
+    "topics": [
+      "space"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:08"
+  },
+  {
+    "id": "b02cb3620a6c2",
+    "date": "2026-12-08",
+    "title": "田野股份造假上市，新茶饮“卖水人”走到退市边缘",
+    "url": "https://www.tmtpost.com/8232155.html",
+    "source": "钛媒体",
+    "published": "2026-12-08T02:54:07+00:00",
+    "summary": "餐厅集体进行一人化改造。",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:08"
+  },
+  {
+    "id": "bcf21a91ead91",
+    "date": "2026-12-08",
+    "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+    "url": "https://www.qbitai.com/2026/12/515917.html",
+    "source": "量子位",
+    "published": "2026-12-08T02:51:50+00:00",
+    "summary": "45秒直出、70个全模态参考",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:04"
+  },
+  {
+    "id": "bbad664b3eeff",
+    "date": "2026-12-08",
+    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "url": "https://www.qbitai.com/2026/12/515914.html",
+    "source": "量子位",
+    "published": "2026-12-08T02:50:12+00:00",
+    "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:04"
+  },
+  {
+    "id": "b991e05f24cc0",
+    "date": "2026-12-08",
+    "title": "放弃蒸馏之后，字节开始在国产芯片上“修路”",
+    "url": "https://www.tmtpost.com/8231962.html",
+    "source": "钛媒体",
+    "published": "2026-12-08T02:40:18+00:00",
+    "summary": "放弃知识蒸馏、押注Scaling，字节Seed把国产芯片推上预训练牌桌。",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:08"
+  },
+  {
+    "id": "ba66bd58bdc98",
+    "date": "2026-12-08",
+    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+    "url": "https://www.qbitai.com/2026/12/515904.html",
+    "source": "量子位",
+    "published": "2026-12-08T02:39:47+00:00",
+    "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+    "topics": [
+      "world",
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:04"
+  },
+  {
+    "id": "b812765261e82",
+    "date": "2026-12-08",
+    "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+    "url": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-08T02:34:14+00:00",
+    "summary": "让好想法不再「倒」在开机前 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:07"
+  },
+  {
+    "id": "b266fe4114324",
+    "date": "2026-12-08",
+    "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+    "url": "https://www.qbitai.com/2026/12/515899.html",
+    "source": "量子位",
+    "published": "2026-12-08T02:34:04+00:00",
+    "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:04"
+  },
+  {
+    "id": "ba5ec9c40ac5e",
+    "date": "2026-12-08",
+    "title": "外卖超时罚款取消了，骑手却更慌了",
+    "url": "https://www.tmtpost.com/8232085.html",
+    "source": "钛媒体",
+    "published": "2026-12-08T02:12:00+00:00",
+    "summary": "算法之外的“牢笼”。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:08"
+  },
+  {
+    "id": "b63a68be2e162",
+    "date": "2026-12-08",
+    "title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
+    "url": "https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-08T01:07:06+00:00",
+    "summary": "好的 AI 视频模型，应该让创作回归快乐 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:07"
+  },
+  {
+    "id": "b42fb95698641",
+    "date": "2026-12-08",
+    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+    "url": "https://www.qbitai.com/2026/12/515891.html",
+    "source": "量子位",
+    "published": "2026-12-08T01:01:02+00:00",
+    "summary": "做出“影像云平台+大模型”长期运营新模式",
+    "topics": [
+      "ai",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:04"
+  },
+  {
+    "id": "b95486f37877c",
+    "date": "2026-12-08",
+    "title": "警惕！一顿炸鸡配可乐，诱发急性胰腺炎",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744625.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-08T00:48:57+00:00",
+    "summary": "一顿炸鸡配可乐",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
+    "id": "b48bba9345660",
+    "date": "2026-12-08",
+    "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+    "url": "http://www.geekpark.net/news/375031",
+    "source": "极客公园",
+    "published": "2026-12-08T00:41:13+00:00",
+    "summary": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10% SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉…",
+    "topics": [
+      "space",
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:06"
+  },
+  {
+    "id": "bc1872bb9895f",
+    "date": "2026-12-08",
+    "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+    "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "published": "2026-12-08T00:17:44+00:00",
+    "summary": "· 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 · 特斯拉上海超级工厂第 500 万辆整车下线 · 乘联分会负…",
+    "topics": [
+      "ai",
+      "space"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:07"
+  },
+  {
+    "id": "b51a5e4645d97",
+    "date": "2026-12-08",
+    "title": "免疫力长期低下增加癌症风险！记住“3做2不做”帮你提升免疫力",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744607.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-07T23:44:50+00:00",
+    "summary": "免疫力低下",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-08T12:10:16"
+  },
+  {
     "id": "b43e2140179ad",
     "date": "2026-12-08",
     "title": "院士企业家聚焦三大关键词 共话科产融合",
@@ -440,222 +853,5 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-08T07:10:02"
-  },
-  {
-    "id": "bf6d1669d231a",
-    "date": "2026-12-08",
-    "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
-    "url": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-12-07T04:00:00+00:00",
-    "summary": "App 时代过去，苹果需要再革命一次 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:18"
-  },
-  {
-    "id": "bbf9e17a270a7",
-    "date": "2026-12-08",
-    "title": "“生活型癌症”增多趋势要当心 吸烟饮酒久坐等不良习惯或升高患癌风险",
-    "url": "https://www.chinanews.com.cn/jk/2026/12-07/10744110.shtml",
-    "source": "中新·健康",
-    "published": "2026-12-07T03:52:13+00:00",
-    "summary": "国家癌症中心近日发布的数据显示，我国癌症发病格局正在发生结构性变化——从过去以“感染型癌症”为主，逐步转向“生活型癌症”。目前我国发病率前五的癌…",
-    "topics": [
-      "health",
-      "medtech"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:21"
-  },
-  {
-    "id": "b2bbcfa76c6c8",
-    "date": "2026-12-08",
-    "title": "大雪节气到 饮食起居该如何调整？",
-    "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743994.shtml",
-    "source": "中新·健康",
-    "published": "2026-12-07T01:17:20+00:00",
-    "summary": "今天(7日)我们迎来大雪节气。昨天北方多地飘雪，雪还不小，看上去很是应景。",
-    "topics": [
-      "health",
-      "medtech"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:21"
-  },
-  {
-    "id": "b106063cee12c",
-    "date": "2026-12-08",
-    "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
-    "url": "http://www.geekpark.net/news/374949",
-    "source": "极客公园",
-    "published": "2026-12-07T00:27:55+00:00",
-    "summary": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当…",
-    "topics": [
-      "world",
-      "chip"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:17"
-  },
-  {
-    "id": "bbefeb66f8411",
-    "date": "2026-12-08",
-    "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-    "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-12-07T00:00:09+00:00",
-    "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范…",
-    "topics": [
-      "ai",
-      "world"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:18"
-  },
-  {
-    "id": "b4b1702ec5124",
-    "date": "2026-12-08",
-    "title": "靠维生素“续命”？长期猛补小心中毒",
-    "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743970.shtml",
-    "source": "中新·健康",
-    "published": "2026-12-06T23:54:42+00:00",
-    "summary": "朝“问”健康丨靠维生素“续命”？长期猛补小心中毒",
-    "topics": [
-      "health",
-      "medtech"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:21"
-  },
-  {
-    "id": "b4688639a8037",
-    "date": "2026-12-08",
-    "title": "欧阳自远院士：我对这代孩子的几句心里话",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575925.shtm",
-    "source": "科学网",
-    "published": "2026-12-06T16:43:00+08:00",
-    "summary": "&nbsp; 编者按： 12月5日，&ldquo;智启未来&middot;青少年人工智能素养提升公益计划&rdquo;2026年度总结会在北京举…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:20"
-  },
-  {
-    "id": "b5222bdfcf6c1",
-    "date": "2026-12-08",
-    "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
-    "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-12-06T07:00:05+00:00",
-    "summary": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:18"
-  },
-  {
-    "id": "b94dae399b7c0",
-    "date": "2026-12-08",
-    "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
-    "url": "http://www.geekpark.net/news/374941",
-    "source": "极客公园",
-    "published": "2026-12-06T00:38:58+00:00",
-    "summary": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Ant…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:17"
-  },
-  {
-    "id": "bc7b4982b3ced",
-    "date": "2026-12-08",
-    "title": "陈正超：筑牢阻断艾滋病母婴传播“围产防线”",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575889.shtm",
-    "source": "科学网",
-    "published": "2026-12-05T21:07:00+08:00",
-    "summary": "&nbsp; 随着抗病毒治疗技术的飞跃发展与国家预防艾滋病母婴传播体系的日益完善，人类免疫缺陷病毒（HIV）感染不再是女性生育健康不可逾越的鸿沟…",
-    "topics": [
-      "health",
-      "bio"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:20"
-  },
-  {
-    "id": "bbed498cab94e",
-    "date": "2026-12-08",
-    "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
-    "url": "http://www.geekpark.net/news/374938",
-    "source": "极客公园",
-    "published": "2026-12-05T14:16:46+00:00",
-    "summary": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都…",
-    "topics": [
-      "ai",
-      "medtech"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-08T07:10:17"
-  },
-  {
-    "id": "b550afc769ad8",
-    "date": "2026-12-08",
-    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-    "source": "SpaceNews",
-    "published": "2026-12-03T18:19:00+00:00",
-    "summary": "SPARK, the formally verifiable subset of the Ada language, has been adop…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-08T07:10:20"
-  },
-  {
-    "id": "b0b88c2f9c057",
-    "date": "2026-12-08",
-    "title": "The threats to space and the space industry in 2027",
-    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-    "source": "SpaceNews",
-    "published": "2026-12-03T16:44:38+00:00",
-    "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO o…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-08T07:10:20"
-  },
-  {
-    "id": "bc0e9ee246e28",
-    "date": "2026-12-08",
-    "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-    "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-    "source": "SpaceNews",
-    "published": "2026-12-03T02:00:00+00:00",
-    "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak Int…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-08T07:10:20"
-  },
-  {
-    "id": "b5f1818a3af08",
-    "date": "2026-12-08",
-    "title": "Basalt Space: Why we’re here.",
-    "url": "https://spacenews.com/basalt-space-why-were-here/",
-    "source": "SpaceNews",
-    "published": "2026-12-02T14:00:00+00:00",
-    "summary": "Bringing scalable space to market. It’s been an exciting year for space.…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-08T07:10:20"
   }
 ]
