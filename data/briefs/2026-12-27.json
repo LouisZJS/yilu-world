@@ -1,5 +1,405 @@
 [
   {
+    "id": "b0f6bbfa0e6fc",
+    "date": "2026-12-27",
+    "title": "疫苗处方如何“开得出、接得上、跟得住”",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576955.shtm",
+    "source": "科学网",
+    "published": "2026-12-27T16:13:00+08:00",
+    "summary": "&nbsp; 我国慢性病患者规模庞大，多病共存现象普遍，长期管理任务繁重。随着人口老龄化加深，慢病人群免疫力相对低下，叠加带状疱疹、流感、肺炎等…",
+    "topics": [
+      "bio",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "b2b14dd8d4579",
+    "date": "2026-12-27",
+    "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
+    "url": "https://www.ithome.com/1/048/252.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T13:40:26+00:00",
+    "summary": "IT之家 12 月 27 日消息，在脱不花主持的《长谈》最新一期节目中，华为董事、终端 BG CEO 何刚谈及了麒麟芯片的回归。 ▲ IT之家开…",
+    "topics": [
+      "chip"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "b377f6dc1e4d4",
+    "date": "2026-12-27",
+    "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-27T13:38:13+00:00",
+    "summary": "中新社北京12月27日电 (记者 门睿)回望2026年，从引资引智投资中国，到精准助力中企出海，再到在华创业共享机遇，侨界力量以多种方式参与中国…",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b2ebcc5fc2a42",
+    "date": "2026-12-27",
+    "title": "中新健康 | 雅培因变质风险召回52批次治疗性营养产品",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755700.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-27T13:30:45+00:00",
+    "summary": "中新网北京12月27日电 (钟余)12月26日，美国食品和药物管理局发布公告称，雅培公司自愿召回存在变质风险的52批次治疗性营养产品。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b286e806c1806",
+    "date": "2026-12-27",
+    "title": "链接资本园区校友资源 长沙“满天星杯”赋能青年科创成果转化",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755697.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-27T13:06:55+00:00",
+    "summary": "中新网长沙12月27日电 (记者 唐小晴)27日，“满天星杯”2026中南大学校友及大学生科创大赛决赛在长沙经开区星创荟创新服务中心开赛。69支…",
+    "topics": [
+      "medtech",
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "bdaeb0cb60287",
+    "date": "2026-12-27",
+    "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-27T13:00:21+00:00",
+    "summary": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+    "topics": [
+      "bio"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b335a40ae3824",
+    "date": "2026-12-27",
+    "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
+    "source": "中新·财经",
+    "published": "2026-12-27T12:59:21+00:00",
+    "summary": "央视网消息：27日，中核集团江苏徐圩核能供热发电厂一期工程2号机组核岛建设全面启动，标志着该项目正式迈入双堆型、多机组并行建设新阶段。",
+    "topics": [
+      "finance"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "bd13bf1b8395a",
+    "date": "2026-12-27",
+    "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-27T12:52:43+00:00",
+    "summary": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至204…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "bafdca8ea730c",
+    "date": "2026-12-27",
+    "title": "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台",
+    "url": "https://www.ithome.com/1/048/236.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T12:08:41+00:00",
+    "summary": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九…",
+    "topics": [
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "bda227fdeb38a",
+    "date": "2026-12-27",
+    "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+    "url": "https://www.tmtpost.com/8254454.html",
+    "source": "钛媒体",
+    "published": "2026-12-27T11:39:25+00:00",
+    "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:19"
+  },
+  {
+    "id": "bd6d8bf3ced44",
+    "date": "2026-12-27",
+    "title": "老外开始组团来中国看病了",
+    "url": "https://www.tmtpost.com/8254413.html",
+    "source": "钛媒体",
+    "published": "2026-12-27T11:39:20+00:00",
+    "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+    "topics": [
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:19"
+  },
+  {
+    "id": "b4ab8ad394178",
+    "date": "2026-12-27",
+    "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+    "url": "https://www.tmtpost.com/8238826.html",
+    "source": "钛媒体",
+    "published": "2026-12-27T11:39:14+00:00",
+    "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+    "topics": [
+      "space"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:19"
+  },
+  {
+    "id": "bfd9b4deb6933",
+    "date": "2026-12-27",
+    "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+    "url": "https://www.tmtpost.com/8254202.html",
+    "source": "钛媒体",
+    "published": "2026-12-27T11:38:34+00:00",
+    "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+    "topics": [
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:19"
+  },
+  {
+    "id": "bcdb13728005b",
+    "date": "2026-12-27",
+    "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
+    "url": "https://www.ithome.com/1/048/223.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T11:33:15+00:00",
+    "summary": "IT之家 12 月 27 日消息，据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示， 为减少面向公众推出的 AI 服务“…",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "bcb32f839c432",
+    "date": "2026-12-27",
+    "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
+    "url": "https://www.ithome.com/1/048/222.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T11:29:30+00:00",
+    "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Comp…",
+    "topics": [
+      "material"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "b1b85d9ebe4c0",
+    "date": "2026-12-27",
+    "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
+    "url": "https://www.ithome.com/1/048/220.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T11:08:55+00:00",
+    "summary": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "bd04440a6cd30",
+    "date": "2026-12-27",
+    "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-27T11:04:28+00:00",
+    "summary": "中新网12月27日电 近日，韩国出版行业一项调查再次引发外界对人工智能企业大规模采购图书、“吸血“实体书用于模型训练的关注。据韩媒报道，在有消息…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b8a5b1f13ec6c",
+    "date": "2026-12-27",
+    "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-27T11:02:52+00:00",
+    "summary": "中新社加德满都12月27日电(崔楠 郑怡雯)尼泊尔警方27日证实，一架直升机当天上午在该国中部多拉卡县坠毁，机上4人全部遇难。",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b0d9170ffbdfa",
+    "date": "2026-12-27",
+    "title": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
+    "url": "https://www.ithome.com/1/048/218.htm",
+    "source": "IT之家",
+    "published": "2026-12-27T10:54:23+00:00",
+    "summary": "IT之家 12 月 27 日消息，据 Business Insider 今日报道，美国音响设备厂商 Bose 首席执行官莉拉 · 斯奈德（Lil…",
+    "topics": [
+      "ai",
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:21"
+  },
+  {
+    "id": "bb41164e5e9cf",
+    "date": "2026-12-27",
+    "title": "气温骤降警惕！心梗为啥总挑冬夜下手？",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755609.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-27T09:13:15+00:00",
+    "summary": "冬季是心血管疾病的高发期，很多人觉得心梗是突如其来的意外，但其实风险早已潜伏多年，只是很多人并未放在心上，日积月累，最终在某一刻彻底发作。",
+    "topics": [
+      "climate"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b1e2a588ca3ae",
+    "date": "2026-12-27",
+    "title": "为健康中国建设贡献中医力量",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755593.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-27T09:07:36+00:00",
+    "summary": "记者 武少民 白剑峰",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b662381490f45",
+    "date": "2026-12-27",
+    "title": "菲律宾西达沃省附近海域发生5.5级地震",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
+    "source": "中新·国际",
+    "published": "2026-12-27T07:47:51+00:00",
+    "summary": "中新网马尼拉12月27日电 据菲律宾火山地震研究所消息，12月27日10时30分，菲律宾南部棉兰老岛西达沃省东南97公里海域发生5.5级地震，震…",
+    "topics": [
+      "world"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b132e7852e250",
+    "date": "2026-12-27",
+    "title": "全国中医药专家齐聚青海 为高原医学研究建言献策",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755557.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-27T06:17:38+00:00",
+    "summary": "中新网西宁12月27日电(李隽)27日，“高原中医·津青共铸”天津中医药大学第一附属医院青海医院开诊学术论坛在青海省西宁市举办。",
+    "topics": [
+      "health",
+      "bio"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b01e6fea51b0b",
+    "date": "2026-12-27",
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "url": "https://www.qbitai.com/2026/12/519794.html",
+    "source": "量子位",
+    "published": "2026-12-27T04:35:02+00:00",
+    "summary": "AI正式进入许愿创作时代",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:17"
+  },
+  {
+    "id": "bb4a1671b8517",
+    "date": "2026-12-27",
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "url": "https://www.qbitai.com/2026/12/519778.html",
+    "source": "量子位",
+    "published": "2026-12-27T04:32:38+00:00",
+    "summary": "神经网络只是通向AGI的「脚手架」吗？",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:17"
+  },
+  {
+    "id": "baf0a76867d65",
+    "date": "2026-12-27",
+    "title": "摔倒无小事！冰雪运动有技巧 防寒防伤多留意",
+    "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755506.shtml",
+    "source": "中新·健康",
+    "published": "2026-12-27T03:30:01+00:00",
+    "summary": "一到冬天，各地的冰场、雪场就热闹起来，但是每年都有不少在冰雪运动中受伤的案例，运动前，大家都知道得配齐头盔、护具、雪镜、手套等装备。这些护具该怎…",
+    "topics": [
+      "health",
+      "medtech"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:22"
+  },
+  {
+    "id": "b91e1114a43d2",
+    "date": "2026-12-27",
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "url": "https://www.qbitai.com/2026/12/519770.html",
+    "source": "量子位",
+    "published": "2026-12-27T02:20:08+00:00",
+    "summary": "终极目标是亲手下架Claude Code",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:17"
+  },
+  {
+    "id": "b462692426f5e",
+    "date": "2026-12-27",
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "url": "https://www.qbitai.com/2026/12/519757.html",
+    "source": "量子位",
+    "published": "2026-12-27T02:15:14+00:00",
+    "summary": "张量的欧几里得几何",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:17"
+  },
+  {
     "id": "b9147f169a635",
     "date": "2026-12-27",
     "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
@@ -124,6 +524,20 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-27T03:25:55"
+  },
+  {
+    "id": "b9c9a9798dda5",
+    "date": "2026-12-27",
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "url": "https://www.qbitai.com/2026/12/519737.html",
+    "source": "量子位",
+    "published": "2026-12-26T13:50:45+00:00",
+    "summary": "一场AI之外的创业潮，已悄然展开",
+    "topics": [
+      "ai"
+    ],
+    "lang": "zh",
+    "collected_at": "2026-12-27T21:44:17"
   },
   {
     "id": "bbf1a56d0dc79",
@@ -440,148 +854,5 @@
     ],
     "lang": "zh",
     "collected_at": "2026-12-27T03:25:53"
-  },
-  {
-    "id": "b72a120318543",
-    "date": "2026-12-27",
-    "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-    "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-12-25T06:03:30+00:00",
-    "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:53"
-  },
-  {
-    "id": "b17c3ddf96a61",
-    "date": "2026-12-27",
-    "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-    "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "published": "2026-12-25T00:38:11+00:00",
-    "summary": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Stea…",
-    "topics": [
-      "ai",
-      "chip"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:53"
-  },
-  {
-    "id": "b5bab22c961a8",
-    "date": "2026-12-27",
-    "title": "效率突破15%！我国新一代太阳能电池研究取得新进展",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576830.shtm",
-    "source": "科学网",
-    "published": "2026-12-24T15:27:00+08:00",
-    "summary": "&nbsp; 如果回到2021年，中国科学院青岛生物能源与过程研究所（以下简称“青岛能源所”）固态能源系统技术中心研究员邵志鹏可能不会想到，一次…",
-    "topics": [
-      "material",
-      "climate"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "bf07d1215cea8",
-    "date": "2026-12-27",
-    "title": "戈壁滩上“驯氢”记",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576829.shtm",
-    "source": "科学网",
-    "published": "2026-12-24T15:26:00+08:00",
-    "summary": "&nbsp; 9月初，暑气还未散尽，山东科技大学教授张琦从试验场回到办公室后，仍在对着数据复盘。两个月前，作为该校安全与环境工程学院教授周刚团队…",
-    "topics": [
-      "bio",
-      "material"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "b8c710d4c2c17",
-    "date": "2026-12-27",
-    "title": "以水代硝酸，己二酸生产告别“先污染、后治理”",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576827.shtm",
-    "source": "科学网",
-    "published": "2026-12-24T15:25:00+08:00",
-    "summary": "&nbsp; 从运动鞋鞋面上的纤维，到汽车里的安全气囊、安全带，再到精密齿轮，这些看似不相干的产品，都会追溯到同一种基础化工原料—己二酸。202…",
-    "topics": [
-      "climate"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "b62ff42ebec31",
-    "date": "2026-12-27",
-    "title": "6000平方米中试平台，他们帮菌种跨过产业化“死亡谷”",
-    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576823.shtm",
-    "source": "科学网",
-    "published": "2026-12-24T15:22:00+08:00",
-    "summary": "&nbsp; 12月初，走进中国科学院天津工业生物技术研究所（以下简称天津工生所）智能生物制造中试平台，车间里机器低低轰鸣，空气中浮动着淡淡的发…",
-    "topics": [
-      "bio"
-    ],
-    "lang": "zh",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "b0017d84548f2",
-    "date": "2026-12-27",
-    "title": "Italian startup Space Industries maps growth plans for new factory",
-    "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-    "source": "SpaceNews",
-    "published": "2026-12-22T17:24:28+00:00",
-    "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aimi…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "bab3c6a57dc92",
-    "date": "2026-12-27",
-    "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-    "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-    "source": "SpaceNews",
-    "published": "2026-12-22T15:00:00+00:00",
-    "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "b8938069f7801",
-    "date": "2026-12-27",
-    "title": "Using space to fix the weather forecast with Rei Goffer",
-    "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-    "source": "SpaceNews",
-    "published": "2026-12-17T18:31:12+00:00",
-    "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-foun…",
-    "topics": [
-      "ai"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-27T03:25:55"
-  },
-  {
-    "id": "bda82f32174ea",
-    "date": "2026-12-27",
-    "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-    "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-    "source": "SpaceNews",
-    "published": "2026-12-17T16:00:00+00:00",
-    "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integra…",
-    "topics": [
-      "space"
-    ],
-    "lang": "en",
-    "collected_at": "2026-12-27T03:25:55"
   }
 ]
